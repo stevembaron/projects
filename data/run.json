@@ -1,6 +1,6 @@
 {
-  "at": "2026-11-28T18:13:49+00:00",
-  "generated_at": "2026-11-28T18:13:49+00:00",
+  "at": "2026-11-28T23:39:34+00:00",
+  "generated_at": "2026-11-28T23:39:34+00:00",
   "reports": [
     {
       "source_id": "evo",
@@ -9,8 +9,8 @@
       "error": null,
       "notes": [],
       "pages": 2,
-      "products_seen": 459,
-      "offers": 197,
+      "products_seen": 456,
+      "offers": 193,
       "elapsed_s": 3.4
     },
     {
@@ -20,9 +20,9 @@
       "error": null,
       "notes": [],
       "pages": 12,
-      "products_seen": 2042,
-      "offers": 976,
-      "elapsed_s": 18.6
+      "products_seen": 2027,
+      "offers": 965,
+      "elapsed_s": 18.3
     },
     {
       "source_id": "utahskis",
@@ -31,8 +31,8 @@
       "error": null,
       "notes": [],
       "pages": 2,
-      "products_seen": 38,
-      "offers": 31,
+      "products_seen": 37,
+      "offers": 30,
       "elapsed_s": 3.2
     },
     {
@@ -42,9 +42,9 @@
       "error": null,
       "notes": [],
       "pages": 3,
-      "products_seen": 671,
-      "offers": 662,
-      "elapsed_s": 5.3
+      "products_seen": 666,
+      "offers": 657,
+      "elapsed_s": 5.2
     },
     {
       "source_id": "eriks",
@@ -55,7 +55,7 @@
       "pages": 2,
       "products_seen": 266,
       "offers": 238,
-      "elapsed_s": 3.2
+      "elapsed_s": 3.1
     },
     {
       "source_id": "gearroom",
@@ -66,7 +66,7 @@
       "pages": 2,
       "products_seen": 85,
       "offers": 78,
-      "elapsed_s": 3.2
+      "elapsed_s": 3.1
     },
     {
       "source_id": "jskis",
@@ -77,7 +77,7 @@
       "pages": 2,
       "products_seen": 18,
       "offers": 2,
-      "elapsed_s": 3.2
+      "elapsed_s": 3.1
     },
     {
       "source_id": "4frnt",
@@ -88,7 +88,7 @@
       "pages": 1,
       "products_seen": 24,
       "offers": 20,
-      "elapsed_s": 1.9
+      "elapsed_s": 1.7
     },
     {
       "source_id": "dps",
@@ -110,7 +110,7 @@
       "pages": 2,
       "products_seen": 38,
       "offers": 15,
-      "elapsed_s": 3.2
+      "elapsed_s": 3.1
     },
     {
       "source_id": "on3p",
@@ -132,7 +132,7 @@
       "pages": 1,
       "products_seen": 1,
       "offers": 0,
-      "elapsed_s": 1.7
+      "elapsed_s": 1.6
     },
     {
       "source_id": "armada",
@@ -163,9 +163,9 @@
       "error": null,
       "notes": [],
       "pages": 2,
-      "products_seen": 61,
-      "offers": 31,
-      "elapsed_s": 3.2
+      "products_seen": 62,
+      "offers": 32,
+      "elapsed_s": 3.1
     },
     {
       "source_id": "coloradoskishop",
@@ -174,8 +174,8 @@
       "error": null,
       "notes": [],
       "pages": 2,
-      "products_seen": 372,
-      "offers": 312,
+      "products_seen": 357,
+      "offers": 313,
       "elapsed_s": 3.4
     },
     {
@@ -185,9 +185,9 @@
       "error": null,
       "notes": [],
       "pages": 1,
-      "products_seen": 75,
-      "offers": 71,
-      "elapsed_s": 1.8
+      "products_seen": 74,
+      "offers": 70,
+      "elapsed_s": 1.7
     },
     {
       "source_id": "alpineshopvt",
@@ -197,8 +197,8 @@
       "notes": [],
       "pages": 1,
       "products_seen": 78,
-      "offers": 18,
-      "elapsed_s": 1.8
+      "offers": 17,
+      "elapsed_s": 1.7
     },
     {
       "source_id": "cripplecreek",
@@ -209,7 +209,7 @@
       "pages": 1,
       "products_seen": 84,
       "offers": 79,
-      "elapsed_s": 1.9
+      "elapsed_s": 1.8
     },
     {
       "source_id": "campsaver",
@@ -220,79 +220,44 @@
       "pages": 1,
       "products_seen": 11,
       "offers": 11,
-      "elapsed_s": 2.1
+      "elapsed_s": 2.3
     }
   ],
   "events": {
     "new_offers": [
-      "f8ed8fb42c5b4d",
-      "3ae05ce72c8c7e",
-      "e5fce2e50599e7",
-      "7975f280956671",
-      "926fd3525e7d63",
-      "84abf0ea2c7f24",
-      "9de9a278a3f834",
-      "315672b0d67b73",
-      "7845dc190aa0d0",
-      "5600706031303d",
-      "e742dca2c5c392",
-      "f6f863208d5734",
-      "6cf98c22c61ec4",
-      "f7d69891d7a5c8",
-      "1bbad6c0fa726b",
-      "c25d0c7f579f73",
-      "2d4763796b1d10",
-      "95ca7554a6f138"
+      "47c1e9a03bec59"
     ],
     "gone_offers": [
-      "025a227f1d59a3",
-      "08bb5366369460",
-      "0bee51c5435de6",
-      "13d37664671ca8",
-      "14592615ed0b49",
-      "17aa538a8a2d4e",
-      "23bdae45f56e5e",
-      "2b80b84f773441",
-      "433d03e51046f7",
-      "458bdfeb3e9286",
-      "4c204c150513f0",
-      "5c60ce35b5a049",
-      "60de1c921954b1",
-      "616a97d1bc7644",
-      "685f290eed9537",
-      "68824b5ea3f8e9",
-      "68dc9145c0418c",
-      "75e1e44975e585",
-      "79919f111227f1",
-      "7f2fa8628e98fa",
-      "81c648d3a6315a",
-      "82939d98222a36",
-      "871d7052df3e64",
-      "87b982379f5d55",
-      "8d5d746249d752",
-      "951cfced6e9310",
-      "98be5f2257249c",
-      "9edba447b2f75f",
-      "a50ec51473146b",
-      "ab3e8f0abd98c0",
-      "b2fa0340c1ea0c",
-      "baa6b220a7dc69",
-      "bcb18eb6f19bf0",
-      "bf718f02787835",
-      "c309872e9cad9f",
-      "c6cf1ca6609ea6",
-      "cdf0b4ad171ce2",
-      "d150048e480f35",
-      "ebd833133cdaec",
-      "f0c5707650d79e",
-      "f304bfb829000c",
-      "f6f0da999555ea",
-      "f7d0423b7e379a",
-      "fec72d78319e28"
+      "0529563da9c855",
+      "23a9b33726fed2",
+      "333b1f5a569f94",
+      "37286205316492",
+      "440ca926d07a74",
+      "5100966265ed58",
+      "5bf5344ff20ee3",
+      "6ab286e9f53750",
+      "796b03d4097eb6",
+      "82908b0c7a7a52",
+      "8da28c40752f1b",
+      "90f004d6e68466",
+      "91022b63aa71f2",
+      "a3f352acbc5485",
+      "bdf88c1f303d69",
+      "bfd577e81c2c87",
+      "c2cc143494c84c",
+      "c5f012e61698b2",
+      "cd351829940b95",
+      "d004aab65ddd5e",
+      "e742dca2c5c392",
+      "edbd043534274b",
+      "eec42ac4938f27",
+      "f289f98c5daeb3",
+      "f6f863208d5734"
     ],
     "returned_offers": [
-      "719ff788ef71ff",
-      "281774c4e28116"
+      "eb1c4f3d5b1c74",
+      "9e7151800328e8",
+      "1ebe04b29fc243"
     ]
   },
   "market_log": [
@@ -939,11 +904,18 @@
       "median_claimed_pct": 44.4,
       "median_vs_fmv_pct": -7.7,
       "strong_or_better": 93
+    },
+    {
+      "at": "2026-11-28T23:39:34+00:00",
+      "skis": 1915,
+      "median_claimed_pct": 44.4,
+      "median_vs_fmv_pct": -7.7,
+      "strong_or_better": 94
     }
   ],
   "counts": {
-    "collected": 2780,
-    "published": 2330,
-    "new": 118
+    "collected": 2759,
+    "published": 2308,
+    "new": 113
   }
 }

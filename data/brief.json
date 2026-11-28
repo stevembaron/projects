@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-28T18:13:49+00:00",
+  "generated_at": "2026-11-28T23:39:34+00:00",
   "house": {
     "ski": {
       "kind": "ski",
       "headline": "1 strong deal in 168–172 cm; best is 2026 Faction Dancer 3 at $404",
-      "dek": "We checked 1,933 discounted skis across 16 stores; 229 are in your size and budget.",
+      "dek": "We checked 1,915 discounted skis across 16 stores; 229 are in your size and budget.",
       "sections": [
         {
           "title": "Best of today",
@@ -32,16 +32,16 @@
           "title": "What moved",
           "lines": [
             {
+              "text": "2026 Rossignol Sender Soul 102 (evo) dropped $222 to $205 (52%).",
+              "ref": "78939e1a74c8a9"
+            },
+            {
               "text": "2026 Fischer Ranger (Colorado Ski Shop) dropped $150 to $500 (23%).",
               "ref": "81b66b461959f5"
             },
             {
               "text": "2026 Dynastar M-Pro 108 Ti F-Team (evo) dropped $106 to $415 (20%).",
               "ref": "2ab67c884419b3"
-            },
-            {
-              "text": "2026 Rossignol Rallybird Soul 102 (evo) dropped $86 to $341 (20%).",
-              "ref": "8cb76fedd3aeae"
             },
             {
               "text": "New: 2026 Zag Slap 104 at Lone Pine Gear Exchange, $550, scored 59.",
@@ -56,7 +56,7 @@
               "ref": "163e9745937987"
             },
             {
-              "text": "113 listings sold or came down this week.",
+              "text": "112 listings sold or came down this week.",
               "ref": null
             }
           ],
@@ -66,20 +66,20 @@
           "title": "Close to a buy",
           "lines": [
             {
-              "text": "2026 Rossignol Sender Soul 102 at Lone Pine Gear Exchange is $380 in 172 cm; it becomes a strong deal at about $375 (1% lower).",
-              "ref": "c4730a5ef38e7d"
-            },
-            {
-              "text": "2026 Rossignol Sender Soul 102 at Lone Pine Gear Exchange is $380 in 172 cm; it becomes a strong deal at about $375 (1% lower).",
-              "ref": "5d0d8d88d1295b"
-            },
-            {
               "text": "2023 Blizzard Brahma 82 SP at Lone Pine Gear Exchange is $120 in 166 cm; it becomes a strong deal at about $115 (4% lower).",
               "ref": "b5d3b7d6646c6e"
             },
             {
               "text": "2026 Nordica Enforcer 99 at Alpine Shop VT is $500 in 173 cm; it becomes a strong deal at about $475 (5% lower).",
               "ref": "344c90011bdb4f"
+            },
+            {
+              "text": "2026 Nordica Unleashed 108 at Alpine Shop VT is $500 in 174 cm; it becomes a strong deal at about $470 (6% lower).",
+              "ref": "48545d884b7ed4"
+            },
+            {
+              "text": "2026 Nordica Enforcer 94 at Alpine Shop VT is $480 in 167 cm; it becomes a strong deal at about $450 (6% lower).",
+              "ref": "f5ce4d8c23f0a9"
             }
           ],
           "refs": []
@@ -88,11 +88,11 @@
           "title": "Market notes",
           "lines": [
             {
-              "text": "Most strong prices: Lone Pine Gear Exchange (37), Geartrade (36), evo (17).",
+              "text": "Most strong prices: Lone Pine Gear Exchange (37), Geartrade (36), evo (18).",
               "ref": null
             },
             {
-              "text": "Geartrade has the deepest typical markdown at 55% off list across 600 listings.",
+              "text": "Geartrade has the deepest typical markdown at 55% off list across 593 listings.",
               "ref": null
             },
             {
@@ -110,6 +110,10 @@
           "title": "Good deals that aren't for you",
           "lines": [
             {
+              "text": "2026 Rossignol Sender Soul 102 at evo, $205 (score 97): no length between 166 and 174 cm (has 164).",
+              "ref": "78939e1a74c8a9"
+            },
+            {
               "text": "2025 Atomic Maven 93 C at evo, $228 (score 91): women's-specific model.",
               "ref": "f26761fa9153fd"
             },
@@ -120,22 +124,18 @@
             {
               "text": "2027 Salomon QST 106 at evo, $850 (score 89): over your $500 budget.",
               "ref": "99888328d0ec65"
-            },
-            {
-              "text": "2026 Atomic Maven 103 CTI at Lone Pine Gear Exchange, $400 (score 88): women's-specific model.",
-              "ref": "4c0bf24e2ccf78"
             }
           ],
           "refs": []
         }
       ],
-      "generated_at": "2026-11-28T18:13:49+00:00",
+      "generated_at": "2026-11-28T23:39:34+00:00",
       "author": "house"
     },
     "clothing": {
       "kind": "clothing",
       "headline": "2 strong deals; best is Stio Western Logo Tee at $18",
-      "dek": "We checked 359 discounted clothing listings across 1 stores; 61 are in your size and budget.",
+      "dek": "We checked 355 discounted clothing listings across 1 stores; 61 are in your size and budget.",
       "sections": [
         {
           "title": "Best of today",
@@ -175,19 +175,19 @@
               "ref": "ad3c7662f11f38"
             },
             {
-              "text": "New: Stio Environ Bibs at Geartrade, $234, scored 52.",
-              "ref": "f6f863208d5734"
-            },
-            {
-              "text": "New: Stio Turpin Fleece Snap Shirt at Geartrade, $43.",
-              "ref": "e742dca2c5c392"
-            },
-            {
               "text": "New: Stio Rambler Reversible Jacket at Geartrade, $45.",
               "ref": "315672b0d67b73"
             },
             {
-              "text": "34 listings sold or came down this week.",
+              "text": "New: Stio Quarter Zip Fleece Pullover at Geartrade, $45.",
+              "ref": "5600706031303d"
+            },
+            {
+              "text": "New: Stio Environ Bib at Geartrade, $169.",
+              "ref": "43ae1da29fd296"
+            },
+            {
+              "text": "35 listings sold or came down this week.",
               "ref": null
             }
           ],
@@ -223,7 +223,7 @@
               "ref": null
             },
             {
-              "text": "Geartrade has the deepest typical markdown at 55% off list across 359 listings.",
+              "text": "Geartrade has the deepest typical markdown at 55% off list across 355 listings.",
               "ref": null
             },
             {
@@ -256,13 +256,13 @@
           "refs": []
         }
       ],
-      "generated_at": "2026-11-28T18:13:49+00:00",
+      "generated_at": "2026-11-28T23:39:34+00:00",
       "author": "house"
     },
     "family": {
       "kind": "ski",
       "headline": "Buy now: 2027 Salomon QST 106, $492 at evo",
-      "dek": "We checked 1,933 discounted skis across 16 stores; 358 are in your size and budget.",
+      "dek": "We checked 1,915 discounted skis across 16 stores; 351 are in your size and budget.",
       "sections": [
         {
           "title": "Best of today",
@@ -280,8 +280,8 @@
               "ref": "318cc47b10e1c6"
             },
             {
-              "text": "2026 Rossignol Rallybird Soul 102 at evo, $340 in 156 cm; about $119 under our fair-price estimate; matches your watch list.",
-              "ref": "8cb76fedd3aeae"
+              "text": "2026 Atomic Maven 94 CTI at evo, $341 in 158 cm; about $160 under our fair-price estimate.",
+              "ref": "2e34e1e354e04c"
             }
           ],
           "refs": []
@@ -290,16 +290,16 @@
           "title": "What moved",
           "lines": [
             {
+              "text": "2026 Rossignol Sender Soul 102 (evo) dropped $222 to $205 (52%).",
+              "ref": "78939e1a74c8a9"
+            },
+            {
               "text": "2026 Fischer Ranger (Colorado Ski Shop) dropped $150 to $500 (23%).",
               "ref": "81b66b461959f5"
             },
             {
               "text": "2026 Dynastar M-Pro 108 Ti F-Team (evo) dropped $106 to $415 (20%).",
               "ref": "2ab67c884419b3"
-            },
-            {
-              "text": "2026 Rossignol Rallybird Soul 102 (evo) dropped $86 to $340 (20%).",
-              "ref": "8cb76fedd3aeae"
             },
             {
               "text": "New: 2026 Zag Slap 104 at Lone Pine Gear Exchange, $550, scored 59.",
@@ -314,7 +314,7 @@
               "ref": "163e9745937987"
             },
             {
-              "text": "113 listings sold or came down this week.",
+              "text": "112 listings sold or came down this week.",
               "ref": null
             }
           ],
@@ -323,10 +323,6 @@
         {
           "title": "Close to a buy",
           "lines": [
-            {
-              "text": "2026 Rossignol Sender Soul 102 at Lone Pine Gear Exchange is $380 in 156 cm; it becomes a strong deal at about $375 (1% lower).",
-              "ref": "5d0d8d88d1295b"
-            },
             {
               "text": "2026 Rossignol Rallybird Soul 102 at Lone Pine Gear Exchange is $380 in 156 cm; it becomes a strong deal at about $375 (1% lower).",
               "ref": "00be93c3cc3f95"
@@ -338,6 +334,10 @@
             {
               "text": "2026 Rossignol Sender Soul 92 at evo is $306 in 156 cm; it becomes a strong deal at about $300 (2% lower).",
               "ref": "897c50f8a87730"
+            },
+            {
+              "text": "2026 Head Kore 93 Ti W at evo is $315 in 156 cm; it becomes a strong deal at about $305 (3% lower).",
+              "ref": "0d36cc9806228b"
             }
           ],
           "refs": []
@@ -346,19 +346,19 @@
           "title": "Market notes",
           "lines": [
             {
-              "text": "Most strong prices: Lone Pine Gear Exchange (37), Geartrade (36), evo (17).",
+              "text": "Most strong prices: Lone Pine Gear Exchange (37), Geartrade (36), evo (18).",
               "ref": null
             },
             {
-              "text": "Geartrade has the deepest typical markdown at 55% off list across 600 listings.",
+              "text": "Geartrade has the deepest typical markdown at 55% off list across 593 listings.",
               "ref": null
             },
             {
-              "text": "In your size and budget, the most choice is from Rossignol (71), Dynastar (41), Atomic (28).",
+              "text": "In your size and budget, the most choice is from Rossignol (70), Dynastar (40), Atomic (27).",
               "ref": null
             },
             {
-              "text": "183 of the 358 fitting skis are demo, resale or blemished stock.",
+              "text": "178 of the 351 fitting skis are demo, resale or blemished stock.",
               "ref": null
             }
           ],
@@ -367,6 +367,10 @@
         {
           "title": "Good deals that aren't for you",
           "lines": [
+            {
+              "text": "2026 Rossignol Sender Soul 102 at evo, $205 (score 97): no length between 152 and 162 cm (has 164).",
+              "ref": "78939e1a74c8a9"
+            },
             {
               "text": "2025 Atomic Maven 93 C at evo, $228 (score 91): no length between 152 and 162 cm (has 172).",
               "ref": "f26761fa9153fd"
@@ -378,16 +382,12 @@
             {
               "text": "2026 Zag Mata Ti at Lone Pine Gear Exchange, $299 (score 89): matches a muted term.",
               "ref": "0249aabf71191d"
-            },
-            {
-              "text": "2026 Dynastar M-Pro 108 Ti F-Team at evo, $415 (score 89): no length between 152 and 162 cm (has 182, 192).",
-              "ref": "2ab67c884419b3"
             }
           ],
           "refs": []
         }
       ],
-      "generated_at": "2026-11-28T18:13:49+00:00",
+      "generated_at": "2026-11-28T23:39:34+00:00",
       "author": "house"
     }
   }
