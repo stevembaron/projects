@@ -1,6 +1,6 @@
 {
-  "at": "2026-11-28T23:39:34+00:00",
-  "generated_at": "2026-11-28T23:39:34+00:00",
+  "at": "2026-11-29T18:40:33+00:00",
+  "generated_at": "2026-11-29T18:40:33+00:00",
   "reports": [
     {
       "source_id": "evo",
@@ -9,8 +9,8 @@
       "error": null,
       "notes": [],
       "pages": 2,
-      "products_seen": 456,
-      "offers": 193,
+      "products_seen": 451,
+      "offers": 191,
       "elapsed_s": 3.4
     },
     {
@@ -20,9 +20,9 @@
       "error": null,
       "notes": [],
       "pages": 12,
-      "products_seen": 2027,
-      "offers": 965,
-      "elapsed_s": 18.3
+      "products_seen": 1992,
+      "offers": 941,
+      "elapsed_s": 18.4
     },
     {
       "source_id": "utahskis",
@@ -31,8 +31,8 @@
       "error": null,
       "notes": [],
       "pages": 2,
-      "products_seen": 37,
-      "offers": 30,
+      "products_seen": 35,
+      "offers": 29,
       "elapsed_s": 3.2
     },
     {
@@ -42,9 +42,9 @@
       "error": null,
       "notes": [],
       "pages": 3,
-      "products_seen": 666,
-      "offers": 657,
-      "elapsed_s": 5.2
+      "products_seen": 661,
+      "offers": 652,
+      "elapsed_s": 5.1
     },
     {
       "source_id": "eriks",
@@ -53,9 +53,9 @@
       "error": null,
       "notes": [],
       "pages": 2,
-      "products_seen": 266,
-      "offers": 238,
-      "elapsed_s": 3.1
+      "products_seen": 265,
+      "offers": 237,
+      "elapsed_s": 3.2
     },
     {
       "source_id": "gearroom",
@@ -66,7 +66,7 @@
       "pages": 2,
       "products_seen": 85,
       "offers": 78,
-      "elapsed_s": 3.1
+      "elapsed_s": 3.2
     },
     {
       "source_id": "jskis",
@@ -77,7 +77,7 @@
       "pages": 2,
       "products_seen": 18,
       "offers": 2,
-      "elapsed_s": 3.1
+      "elapsed_s": 3.2
     },
     {
       "source_id": "4frnt",
@@ -88,7 +88,7 @@
       "pages": 1,
       "products_seen": 24,
       "offers": 20,
-      "elapsed_s": 1.7
+      "elapsed_s": 2.0
     },
     {
       "source_id": "dps",
@@ -165,7 +165,7 @@
       "pages": 2,
       "products_seen": 62,
       "offers": 32,
-      "elapsed_s": 3.1
+      "elapsed_s": 3.2
     },
     {
       "source_id": "coloradoskishop",
@@ -185,9 +185,9 @@
       "error": null,
       "notes": [],
       "pages": 1,
-      "products_seen": 74,
-      "offers": 70,
-      "elapsed_s": 1.7
+      "products_seen": 73,
+      "offers": 69,
+      "elapsed_s": 1.8
     },
     {
       "source_id": "alpineshopvt",
@@ -197,7 +197,7 @@
       "notes": [],
       "pages": 1,
       "products_seen": 78,
-      "offers": 17,
+      "offers": 16,
       "elapsed_s": 1.7
     },
     {
@@ -220,45 +220,49 @@
       "pages": 1,
       "products_seen": 11,
       "offers": 11,
-      "elapsed_s": 2.3
+      "elapsed_s": 1.8
     }
   ],
   "events": {
-    "new_offers": [
-      "47c1e9a03bec59"
-    ],
+    "new_offers": [],
     "gone_offers": [
-      "0529563da9c855",
-      "23a9b33726fed2",
-      "333b1f5a569f94",
-      "37286205316492",
-      "440ca926d07a74",
-      "5100966265ed58",
-      "5bf5344ff20ee3",
-      "6ab286e9f53750",
-      "796b03d4097eb6",
-      "82908b0c7a7a52",
-      "8da28c40752f1b",
-      "90f004d6e68466",
-      "91022b63aa71f2",
-      "a3f352acbc5485",
-      "bdf88c1f303d69",
-      "bfd577e81c2c87",
-      "c2cc143494c84c",
-      "c5f012e61698b2",
-      "cd351829940b95",
-      "d004aab65ddd5e",
-      "e742dca2c5c392",
-      "edbd043534274b",
-      "eec42ac4938f27",
-      "f289f98c5daeb3",
-      "f6f863208d5734"
+      "124bd7ed2046b6",
+      "228599a3bf833e",
+      "25910dfff39d85",
+      "2711a7d8214275",
+      "300393d7ad510a",
+      "310554c7764469",
+      "37212f88ec047f",
+      "422ab9efdde0bf",
+      "43c100261759e8",
+      "47ae887b2347b6",
+      "520d6daa05794e",
+      "5c3f3cd8fa2de5",
+      "5e79b4a40752dd",
+      "5eabbab4389ed9",
+      "5fe019a971711a",
+      "7398fb7a2af741",
+      "7eb6bf8f62f012",
+      "86be0086c63167",
+      "8869e3fc9c242a",
+      "88d17f0bde1c7d",
+      "8c90b992fe79a2",
+      "96cab0b4088c34",
+      "a3bb50f5c896c7",
+      "b078b084348f3d",
+      "c414a6d3fedf00",
+      "ca0478298943ef",
+      "cc37bf99e7f933",
+      "cdf18adb684fac",
+      "cf5365bda1fa3c",
+      "d06d495981cc58",
+      "de0ef86ea19ce2",
+      "e33bdbe8d12605",
+      "ecba0bfddd4653",
+      "f54b654d533e3b",
+      "f9ca4c7a06f2f4"
     ],
-    "returned_offers": [
-      "eb1c4f3d5b1c74",
-      "9e7151800328e8",
-      "1ebe04b29fc243"
-    ]
+    "returned_offers": []
   },
   "market_log": [
     {
@@ -911,11 +915,18 @@
       "median_claimed_pct": 44.4,
       "median_vs_fmv_pct": -7.7,
       "strong_or_better": 94
+    },
+    {
+      "at": "2026-11-29T18:40:33+00:00",
+      "skis": 1890,
+      "median_claimed_pct": 44.4,
+      "median_vs_fmv_pct": -7.7,
+      "strong_or_better": 95
     }
   ],
   "counts": {
-    "collected": 2759,
-    "published": 2308,
-    "new": 113
+    "collected": 2724,
+    "published": 2273,
+    "new": 111
   }
 }
