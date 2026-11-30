@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-29T18:40:33+00:00",
+  "generated_at": "2026-11-30T00:11:06+00:00",
   "house": {
     "ski": {
       "kind": "ski",
       "headline": "1 strong deal in 168–172 cm; best is 2026 Faction Dancer 3 at $404",
-      "dek": "We checked 1,890 discounted skis across 16 stores; 225 are in your size and budget.",
+      "dek": "We checked 1,863 discounted skis across 16 stores; 216 are in your size and budget.",
       "sections": [
         {
           "title": "Best of today",
@@ -48,12 +48,12 @@
               "ref": "c3b25371cf970a"
             },
             {
-              "text": "New: 2027 Faction Prodigy 2 Capsule at evo, $583, scored 54.",
-              "ref": "fb7701071731b6"
+              "text": "New: 2027 Rossignol Arcade 84 at Geartrade, $345.",
+              "ref": "45e08940a76987"
             },
             {
-              "text": "New: 2024 Blizzard XCR TLT 10 Binding at Aspen Ski and Board, $200, scored 52.",
-              "ref": "163e9745937987"
+              "text": "New: 2026 Volkl Mantra 88 at evo, $510.",
+              "ref": "d0a69ff2864245"
             },
             {
               "text": "110 listings sold or came down this week.",
@@ -66,12 +66,12 @@
           "title": "Close to a buy",
           "lines": [
             {
-              "text": "2023 Blizzard Brahma 82 SP at Lone Pine Gear Exchange is $120 in 166 cm; it becomes a strong deal at about $115 (4% lower).",
-              "ref": "b5d3b7d6646c6e"
+              "text": "2026 Nordica Enforcer 99 at Alpine Shop VT is $500 in 173 cm; it becomes a strong deal at about $480 (4% lower).",
+              "ref": "344c90011bdb4f"
             },
             {
-              "text": "2026 Nordica Enforcer 99 at Alpine Shop VT is $500 in 173 cm; it becomes a strong deal at about $475 (5% lower).",
-              "ref": "344c90011bdb4f"
+              "text": "2023 Blizzard Brahma 82 SP at Lone Pine Gear Exchange is $120 in 166 cm; it becomes a strong deal at about $115 (4% lower).",
+              "ref": "b5d3b7d6646c6e"
             },
             {
               "text": "2026 Nordica Unleashed 108 at Alpine Shop VT is $500 in 174 cm; it becomes a strong deal at about $470 (6% lower).",
@@ -88,19 +88,19 @@
           "title": "Market notes",
           "lines": [
             {
-              "text": "Most strong prices: Lone Pine Gear Exchange (38), Geartrade (36), evo (18).",
+              "text": "Most strong prices: Lone Pine Gear Exchange (36), Geartrade (35), evo (17).",
               "ref": null
             },
             {
-              "text": "Geartrade has the deepest typical markdown at 55% off list across 579 listings.",
+              "text": "Geartrade has the deepest typical markdown at 55% off list across 561 listings.",
               "ref": null
             },
             {
-              "text": "In your size and budget, the most choice is from Rossignol (42), Elan (21), Salomon (18).",
+              "text": "In your size and budget, the most choice is from Rossignol (42), Elan (18), Salomon (17).",
               "ref": null
             },
             {
-              "text": "133 of the 225 fitting skis are demo, resale or blemished stock.",
+              "text": "126 of the 216 fitting skis are demo, resale or blemished stock.",
               "ref": null
             }
           ],
@@ -127,15 +127,25 @@
             }
           ],
           "refs": []
+        },
+        {
+          "title": "Coverage",
+          "lines": [
+            {
+              "text": "CampSaver: blocked (The retailer served a bot-challenge page).",
+              "ref": null
+            }
+          ],
+          "refs": []
         }
       ],
-      "generated_at": "2026-11-29T18:40:33+00:00",
+      "generated_at": "2026-11-30T00:11:06+00:00",
       "author": "house"
     },
     "clothing": {
       "kind": "clothing",
       "headline": "2 strong deals; best is Stio Western Logo Tee at $18",
-      "dek": "We checked 345 discounted clothing listings across 1 stores; 61 are in your size and budget.",
+      "dek": "We checked 332 discounted clothing listings across 1 stores; 58 are in your size and budget.",
       "sections": [
         {
           "title": "Best of today",
@@ -175,10 +185,6 @@
               "ref": "ad3c7662f11f38"
             },
             {
-              "text": "New: Stio Rambler Reversible Jacket at Geartrade, $45.",
-              "ref": "315672b0d67b73"
-            },
-            {
               "text": "New: Stio Quarter Zip Fleece Pullover at Geartrade, $45.",
               "ref": "5600706031303d"
             },
@@ -187,7 +193,11 @@
               "ref": "43ae1da29fd296"
             },
             {
-              "text": "39 listings sold or came down this week.",
+              "text": "New: Stio Environ Jacket at Geartrade, $240.",
+              "ref": "7845dc190aa0d0"
+            },
+            {
+              "text": "38 listings sold or came down this week.",
               "ref": null
             }
           ],
@@ -223,11 +233,11 @@
               "ref": null
             },
             {
-              "text": "Geartrade has the deepest typical markdown at 55% off list across 345 listings.",
+              "text": "Geartrade has the deepest typical markdown at 55% off list across 332 listings.",
               "ref": null
             },
             {
-              "text": "In your size and budget, the most choice is from Stio (61).",
+              "text": "In your size and budget, the most choice is from Stio (58).",
               "ref": null
             }
           ],
@@ -254,15 +264,25 @@
             }
           ],
           "refs": []
+        },
+        {
+          "title": "Coverage",
+          "lines": [
+            {
+              "text": "CampSaver: blocked (The retailer served a bot-challenge page).",
+              "ref": null
+            }
+          ],
+          "refs": []
         }
       ],
-      "generated_at": "2026-11-29T18:40:33+00:00",
+      "generated_at": "2026-11-30T00:11:06+00:00",
       "author": "house"
     },
     "family": {
       "kind": "ski",
       "headline": "Buy now: 2027 Salomon QST 106, $492 at evo",
-      "dek": "We checked 1,890 discounted skis across 16 stores; 345 are in your size and budget.",
+      "dek": "We checked 1,863 discounted skis across 16 stores; 336 are in your size and budget.",
       "sections": [
         {
           "title": "Best of today",
@@ -306,12 +326,12 @@
               "ref": "c3b25371cf970a"
             },
             {
-              "text": "New: 2027 Faction Prodigy 2 Capsule at evo, $583, scored 54.",
-              "ref": "fb7701071731b6"
+              "text": "New: 2027 Rossignol Arcade 84 at Geartrade, $345.",
+              "ref": "45e08940a76987"
             },
             {
-              "text": "New: 2024 Blizzard XCR TLT 10 Binding at Aspen Ski and Board, $200, scored 52.",
-              "ref": "163e9745937987"
+              "text": "New: 2026 Volkl Mantra 88 at evo, $510.",
+              "ref": "d0a69ff2864245"
             },
             {
               "text": "110 listings sold or came down this week.",
@@ -346,19 +366,19 @@
           "title": "Market notes",
           "lines": [
             {
-              "text": "Most strong prices: Lone Pine Gear Exchange (38), Geartrade (36), evo (18).",
+              "text": "Most strong prices: Lone Pine Gear Exchange (36), Geartrade (35), evo (17).",
               "ref": null
             },
             {
-              "text": "Geartrade has the deepest typical markdown at 55% off list across 579 listings.",
+              "text": "Geartrade has the deepest typical markdown at 55% off list across 561 listings.",
               "ref": null
             },
             {
-              "text": "In your size and budget, the most choice is from Rossignol (69), Dynastar (40), Atomic (27).",
+              "text": "In your size and budget, the most choice is from Rossignol (67), Dynastar (37), Atomic (27).",
               "ref": null
             },
             {
-              "text": "173 of the 345 fitting skis are demo, resale or blemished stock.",
+              "text": "169 of the 336 fitting skis are demo, resale or blemished stock.",
               "ref": null
             }
           ],
@@ -385,9 +405,19 @@
             }
           ],
           "refs": []
+        },
+        {
+          "title": "Coverage",
+          "lines": [
+            {
+              "text": "CampSaver: blocked (The retailer served a bot-challenge page).",
+              "ref": null
+            }
+          ],
+          "refs": []
         }
       ],
-      "generated_at": "2026-11-29T18:40:33+00:00",
+      "generated_at": "2026-11-30T00:11:06+00:00",
       "author": "house"
     }
   }
