@@ -1,18 +1,14 @@
 {
-  "generated_at": "2026-11-30T00:11:06+00:00",
+  "generated_at": "2026-11-30T23:22:45+00:00",
   "house": {
     "ski": {
       "kind": "ski",
-      "headline": "1 strong deal in 168–172 cm; best is 2026 Faction Dancer 3 at $404",
-      "dek": "We checked 1,863 discounted skis across 16 stores; 216 are in your size and budget.",
+      "headline": "Nothing to pounce on. 21 skis in 168–172 cm worth watching",
+      "dek": "We checked 1,832 discounted skis across 16 stores; 212 are in your size and budget. None is cheap enough to call a strong deal yet, so the useful news today is in what moved and what is close.",
       "sections": [
         {
-          "title": "Best of today",
+          "title": "Worth watching",
           "lines": [
-            {
-              "text": "2026 Faction Dancer 3 at evo, $404 in 172 cm; about $144 under our fair-price estimate; but how it skis is unknown for this model.",
-              "ref": "163229660fde6f"
-            },
             {
               "text": "Rossignol Escaper 87 Touring at Geartrade, $209 in 174 cm; about $111 under our fair-price estimate; but built light for touring; less damp on resort snow.",
               "ref": "55738a323f2419"
@@ -24,6 +20,10 @@
             {
               "text": "2025 Blizzard Anomaly 84R at Lone Pine Gear Exchange, $200 in 170 cm; about $166 under our fair-price estimate; includes adjustable demo bindings; but prefers to be carved; less forgiving of slarved turns.",
               "ref": "336ba05fe58881"
+            },
+            {
+              "text": "2024 Dynastar M-Pro 99 at Lone Pine Gear Exchange, $280 in 170 cm; about $104 under our fair-price estimate; matches your watch list; but close to your Blizzard Rustler 9.",
+              "ref": "81b0d71b37f4a0"
             }
           ],
           "refs": []
@@ -36,27 +36,27 @@
               "ref": "78939e1a74c8a9"
             },
             {
-              "text": "2026 Atomic Maverick 96 CTI (Lone Pine Gear Exchange) dropped $94 to $281 (25%).",
-              "ref": "f37bb4b0875630"
-            },
-            {
               "text": "2026 Fischer Ranger (Colorado Ski Shop) dropped $150 to $500 (23%).",
               "ref": "81b66b461959f5"
             },
             {
-              "text": "New: 2026 Zag Slap 104 at Lone Pine Gear Exchange, $550, scored 59.",
-              "ref": "c3b25371cf970a"
+              "text": "2026 Dynastar M-Pro 108 Ti F-Team (evo) dropped $106 to $415 (20%).",
+              "ref": "2ab67c884419b3"
             },
             {
-              "text": "New: 2027 Rossignol Arcade 84 at Geartrade, $345.",
-              "ref": "45e08940a76987"
+              "text": "New: Tyrolia Hinterl at Lone Pine Gear Exchange, $600, scored 74.",
+              "ref": "4246779ac9dbbf"
             },
             {
-              "text": "New: 2026 Volkl Mantra 88 at evo, $510.",
-              "ref": "d0a69ff2864245"
+              "text": "New: Rossignol Experience 80 Carbon at Lone Pine Gear Exchange, $100, scored 71.",
+              "ref": "66ae0c9cac495f"
             },
             {
-              "text": "110 listings sold or came down this week.",
+              "text": "New: Tyrolia Hinterl at Lone Pine Gear Exchange, $600, scored 66.",
+              "ref": "4385a19fedd089"
+            },
+            {
+              "text": "111 listings sold or came down this week.",
               "ref": null
             }
           ],
@@ -88,19 +88,19 @@
           "title": "Market notes",
           "lines": [
             {
-              "text": "Most strong prices: Lone Pine Gear Exchange (36), Geartrade (35), evo (17).",
+              "text": "Most strong prices: Lone Pine Gear Exchange (37), Geartrade (34), evo (16).",
               "ref": null
             },
             {
-              "text": "Geartrade has the deepest typical markdown at 55% off list across 561 listings.",
+              "text": "Geartrade has the deepest typical markdown at 55% off list across 539 listings.",
               "ref": null
             },
             {
-              "text": "In your size and budget, the most choice is from Rossignol (42), Elan (18), Salomon (17).",
+              "text": "In your size and budget, the most choice is from Rossignol (41), Dynastar (17), Salomon (17).",
               "ref": null
             },
             {
-              "text": "126 of the 216 fitting skis are demo, resale or blemished stock.",
+              "text": "122 of the 212 fitting skis are demo, resale or blemished stock.",
               "ref": null
             }
           ],
@@ -127,25 +127,15 @@
             }
           ],
           "refs": []
-        },
-        {
-          "title": "Coverage",
-          "lines": [
-            {
-              "text": "CampSaver: blocked (The retailer served a bot-challenge page).",
-              "ref": null
-            }
-          ],
-          "refs": []
         }
       ],
-      "generated_at": "2026-11-30T00:11:06+00:00",
+      "generated_at": "2026-11-30T23:22:45+00:00",
       "author": "house"
     },
     "clothing": {
       "kind": "clothing",
       "headline": "2 strong deals; best is Stio Western Logo Tee at $18",
-      "dek": "We checked 332 discounted clothing listings across 1 stores; 58 are in your size and budget.",
+      "dek": "We checked 319 discounted clothing listings across 1 stores; 55 are in your size and budget.",
       "sections": [
         {
           "title": "Best of today",
@@ -173,31 +163,23 @@
           "title": "What moved",
           "lines": [
             {
-              "text": "Stio OPR Shorts (Geartrade) dropped $2.48 to $42 (6%).",
+              "text": "Stio OPR Shorts (Geartrade) dropped $2.49 to $40 (6%).",
               "ref": "074908a2e36018"
+            },
+            {
+              "text": "Stio LS Tech Shirt (Geartrade) dropped $1.48 to $34 (4%).",
+              "ref": "ad3c7662f11f38"
             },
             {
               "text": "Stio Divide Polo (Geartrade) dropped $0.98 to $23 (4%).",
               "ref": "05558bb0620392"
             },
             {
-              "text": "Stio LS Tech Shirt (Geartrade) dropped $1.48 to $36 (4%).",
-              "ref": "ad3c7662f11f38"
+              "text": "New: Stio Sidecut Tech Hoodie at Geartrade, $85.",
+              "ref": "f8dfefe9356930"
             },
             {
-              "text": "New: Stio Quarter Zip Fleece Pullover at Geartrade, $45.",
-              "ref": "5600706031303d"
-            },
-            {
-              "text": "New: Stio Environ Bib at Geartrade, $169.",
-              "ref": "43ae1da29fd296"
-            },
-            {
-              "text": "New: Stio Environ Jacket at Geartrade, $240.",
-              "ref": "7845dc190aa0d0"
-            },
-            {
-              "text": "38 listings sold or came down this week.",
+              "text": "37 listings sold or came down this week.",
               "ref": null
             }
           ],
@@ -233,11 +215,11 @@
               "ref": null
             },
             {
-              "text": "Geartrade has the deepest typical markdown at 55% off list across 332 listings.",
+              "text": "Geartrade has the deepest typical markdown at 55% off list across 319 listings.",
               "ref": null
             },
             {
-              "text": "In your size and budget, the most choice is from Stio (58).",
+              "text": "In your size and budget, the most choice is from Stio (55).",
               "ref": null
             }
           ],
@@ -264,25 +246,15 @@
             }
           ],
           "refs": []
-        },
-        {
-          "title": "Coverage",
-          "lines": [
-            {
-              "text": "CampSaver: blocked (The retailer served a bot-challenge page).",
-              "ref": null
-            }
-          ],
-          "refs": []
         }
       ],
-      "generated_at": "2026-11-30T00:11:06+00:00",
+      "generated_at": "2026-11-30T23:22:45+00:00",
       "author": "house"
     },
     "family": {
       "kind": "ski",
       "headline": "Buy now: 2027 Salomon QST 106, $492 at evo",
-      "dek": "We checked 1,863 discounted skis across 16 stores; 336 are in your size and budget.",
+      "dek": "We checked 1,832 discounted skis across 16 stores; 328 are in your size and budget.",
       "sections": [
         {
           "title": "Best of today",
@@ -296,12 +268,12 @@
               "ref": "4c0bf24e2ccf78"
             },
             {
-              "text": "2026 Atomic Maven 103 CTI at Lone Pine Gear Exchange, $400 in 156 cm; about $234 under our fair-price estimate.",
-              "ref": "318cc47b10e1c6"
-            },
-            {
               "text": "2026 Atomic Maven 94 CTI at evo, $341 in 158 cm; about $160 under our fair-price estimate.",
               "ref": "2e34e1e354e04c"
+            },
+            {
+              "text": "2026 Rossignol Rallybird Soul 102 at evo, $340 in 156 cm; about $119 under our fair-price estimate; matches your watch list.",
+              "ref": "8cb76fedd3aeae"
             }
           ],
           "refs": []
@@ -314,27 +286,27 @@
               "ref": "78939e1a74c8a9"
             },
             {
-              "text": "2026 Atomic Maverick 96 CTI (Lone Pine Gear Exchange) dropped $94 to $281 (25%).",
-              "ref": "f37bb4b0875630"
-            },
-            {
               "text": "2026 Fischer Ranger (Colorado Ski Shop) dropped $150 to $500 (23%).",
               "ref": "81b66b461959f5"
             },
             {
-              "text": "New: 2026 Zag Slap 104 at Lone Pine Gear Exchange, $550, scored 59.",
-              "ref": "c3b25371cf970a"
+              "text": "2026 Dynastar M-Pro 108 Ti F-Team (evo) dropped $106 to $415 (20%).",
+              "ref": "2ab67c884419b3"
             },
             {
-              "text": "New: 2027 Rossignol Arcade 84 at Geartrade, $345.",
-              "ref": "45e08940a76987"
+              "text": "New: Tyrolia Hinterl at Lone Pine Gear Exchange, $600, scored 74.",
+              "ref": "4246779ac9dbbf"
             },
             {
-              "text": "New: 2026 Volkl Mantra 88 at evo, $510.",
-              "ref": "d0a69ff2864245"
+              "text": "New: Rossignol Experience 80 Carbon at Lone Pine Gear Exchange, $100, scored 71.",
+              "ref": "66ae0c9cac495f"
             },
             {
-              "text": "110 listings sold or came down this week.",
+              "text": "New: Tyrolia Hinterl at Lone Pine Gear Exchange, $600, scored 66.",
+              "ref": "4385a19fedd089"
+            },
+            {
+              "text": "111 listings sold or came down this week.",
               "ref": null
             }
           ],
@@ -352,12 +324,12 @@
               "ref": "23b330a57edab8"
             },
             {
-              "text": "2026 Rossignol Sender Soul 92 at evo is $306 in 156 cm; it becomes a strong deal at about $300 (2% lower).",
-              "ref": "897c50f8a87730"
-            },
-            {
               "text": "2026 Head Kore 93 Ti W at evo is $315 in 156 cm; it becomes a strong deal at about $305 (3% lower).",
               "ref": "0d36cc9806228b"
+            },
+            {
+              "text": "2026 Dynastar M-Menace 90 at Geartrade is $164 in 160 cm; it becomes a strong deal at about $160 (2% lower).",
+              "ref": "7139b5547478d5"
             }
           ],
           "refs": []
@@ -366,19 +338,19 @@
           "title": "Market notes",
           "lines": [
             {
-              "text": "Most strong prices: Lone Pine Gear Exchange (36), Geartrade (35), evo (17).",
+              "text": "Most strong prices: Lone Pine Gear Exchange (37), Geartrade (34), evo (16).",
               "ref": null
             },
             {
-              "text": "Geartrade has the deepest typical markdown at 55% off list across 561 listings.",
+              "text": "Geartrade has the deepest typical markdown at 55% off list across 539 listings.",
               "ref": null
             },
             {
-              "text": "In your size and budget, the most choice is from Rossignol (67), Dynastar (37), Atomic (27).",
+              "text": "In your size and budget, the most choice is from Rossignol (65), Dynastar (38), Atomic (24).",
               "ref": null
             },
             {
-              "text": "169 of the 336 fitting skis are demo, resale or blemished stock.",
+              "text": "163 of the 328 fitting skis are demo, resale or blemished stock.",
               "ref": null
             }
           ],
@@ -405,19 +377,9 @@
             }
           ],
           "refs": []
-        },
-        {
-          "title": "Coverage",
-          "lines": [
-            {
-              "text": "CampSaver: blocked (The retailer served a bot-challenge page).",
-              "ref": null
-            }
-          ],
-          "refs": []
         }
       ],
-      "generated_at": "2026-11-30T00:11:06+00:00",
+      "generated_at": "2026-11-30T23:22:45+00:00",
       "author": "house"
     }
   }

@@ -1,6 +1,6 @@
 {
-  "at": "2026-11-30T00:11:06+00:00",
-  "generated_at": "2026-11-30T00:11:06+00:00",
+  "at": "2026-11-30T23:22:45+00:00",
+  "generated_at": "2026-11-30T23:22:45+00:00",
   "reports": [
     {
       "source_id": "evo",
@@ -9,8 +9,8 @@
       "error": null,
       "notes": [],
       "pages": 2,
-      "products_seen": 450,
-      "offers": 190,
+      "products_seen": 441,
+      "offers": 181,
       "elapsed_s": 3.4
     },
     {
@@ -20,9 +20,9 @@
       "error": null,
       "notes": [],
       "pages": 12,
-      "products_seen": 1947,
-      "offers": 910,
-      "elapsed_s": 18.3
+      "products_seen": 1899,
+      "offers": 875,
+      "elapsed_s": 18.2
     },
     {
       "source_id": "utahskis",
@@ -31,9 +31,9 @@
       "error": null,
       "notes": [],
       "pages": 2,
-      "products_seen": 35,
-      "offers": 29,
-      "elapsed_s": 3.2
+      "products_seen": 36,
+      "offers": 30,
+      "elapsed_s": 3.1
     },
     {
       "source_id": "lonepine",
@@ -42,9 +42,9 @@
       "error": null,
       "notes": [],
       "pages": 3,
-      "products_seen": 654,
-      "offers": 645,
-      "elapsed_s": 5.1
+      "products_seen": 656,
+      "offers": 646,
+      "elapsed_s": 5.0
     },
     {
       "source_id": "eriks",
@@ -53,9 +53,9 @@
       "error": null,
       "notes": [],
       "pages": 2,
-      "products_seen": 265,
-      "offers": 237,
-      "elapsed_s": 3.2
+      "products_seen": 263,
+      "offers": 235,
+      "elapsed_s": 3.1
     },
     {
       "source_id": "gearroom",
@@ -77,7 +77,7 @@
       "pages": 2,
       "products_seen": 18,
       "offers": 2,
-      "elapsed_s": 3.2
+      "elapsed_s": 3.1
     },
     {
       "source_id": "4frnt",
@@ -86,9 +86,9 @@
       "error": null,
       "notes": [],
       "pages": 1,
-      "products_seen": 24,
-      "offers": 20,
-      "elapsed_s": 1.8
+      "products_seen": 35,
+      "offers": 31,
+      "elapsed_s": 1.7
     },
     {
       "source_id": "dps",
@@ -108,7 +108,7 @@
       "error": null,
       "notes": [],
       "pages": 2,
-      "products_seen": 38,
+      "products_seen": 37,
       "offers": 15,
       "elapsed_s": 3.1
     },
@@ -141,7 +141,7 @@
       "error": null,
       "notes": [],
       "pages": 1,
-      "products_seen": 12,
+      "products_seen": 11,
       "offers": 6,
       "elapsed_s": 1.6
     },
@@ -163,9 +163,9 @@
       "error": null,
       "notes": [],
       "pages": 2,
-      "products_seen": 62,
-      "offers": 32,
-      "elapsed_s": 3.2
+      "products_seen": 60,
+      "offers": 31,
+      "elapsed_s": 3.1
     },
     {
       "source_id": "coloradoskishop",
@@ -175,8 +175,8 @@
       "notes": [],
       "pages": 2,
       "products_seen": 357,
-      "offers": 313,
-      "elapsed_s": 3.5
+      "offers": 312,
+      "elapsed_s": 3.4
     },
     {
       "source_id": "gearx",
@@ -185,8 +185,8 @@
       "error": null,
       "notes": [],
       "pages": 1,
-      "products_seen": 73,
-      "offers": 69,
+      "products_seen": 72,
+      "offers": 68,
       "elapsed_s": 1.7
     },
     {
@@ -207,74 +207,138 @@
       "error": null,
       "notes": [],
       "pages": 1,
-      "products_seen": 84,
-      "offers": 79,
-      "elapsed_s": 1.9
+      "products_seen": 82,
+      "offers": 77,
+      "elapsed_s": 1.8
     },
     {
       "source_id": "campsaver",
       "name": "CampSaver",
-      "status": "blocked",
-      "error": "The retailer served a bot-challenge page",
+      "status": "ok",
+      "error": null,
       "notes": [],
-      "pages": 0,
-      "products_seen": 0,
-      "offers": 0,
-      "elapsed_s": 1.7
+      "pages": 1,
+      "products_seen": 11,
+      "offers": 11,
+      "elapsed_s": 2.3
     }
   ],
   "events": {
     "new_offers": [
-      "d0a69ff2864245"
+      "f8dfefe9356930",
+      "aec901e3808f3e",
+      "4616e3a27ea52d",
+      "8511ca82b99dce",
+      "4246779ac9dbbf",
+      "ab48d4a69780a6",
+      "5359108ecc5a36",
+      "4385a19fedd089",
+      "a6dba4fea3cb65",
+      "42b788512b2b17",
+      "3284e9aa97701d",
+      "3e8eeb68163309",
+      "03f7f04bd9418e",
+      "cb6dfce530584e",
+      "1da49350cca259",
+      "8ef575b5d28533",
+      "66ae0c9cac495f",
+      "e4ce15c291153c",
+      "b6bfa36cbd5ce4",
+      "819458effcb77a",
+      "6bc824df7ec50b",
+      "8786a78b00d873",
+      "a337c1f244c3fb",
+      "ec027dc152bbd6",
+      "17a43eedbad6fd",
+      "60a67b2b49c5e0",
+      "71ce839c62ee57",
+      "65b00137aa7637",
+      "997aea1bd6c7ba",
+      "f90fc5b4896b2d"
     ],
     "gone_offers": [
-      "289542a836b125",
-      "2bb6689aa23c73",
-      "2cce85dcceab91",
-      "315672b0d67b73",
-      "3162d7d8b7c5bb",
-      "3464bfd16e765c",
-      "37664b53591fbd",
-      "39033f32158bc0",
-      "3b53d5cce879d4",
-      "3ed24fff967af1",
-      "4b4c582fc15deb",
-      "5277bd6a8092f9",
-      "5482809f934c10",
-      "55b03d8329c6a4",
-      "56ee2740da9d35",
-      "5a482feb539155",
-      "5aa47fa39aeaa3",
-      "606281aaa9401a",
-      "6de9c5cac4c8be",
-      "702213dcf4aa99",
-      "883812c5db5838",
-      "8e7f6d7859048d",
-      "908726f2833fff",
-      "90d8caccfa56ef",
-      "974bcd60eaf598",
-      "9ba757e6286dff",
-      "9c2855ef8d2747",
-      "9c4bbb2a663c93",
-      "a24a422af69535",
-      "aa4b648c88e82d",
-      "b0efe056f96394",
-      "bc4c417e9613a1",
-      "d5bad467ca5bb7",
-      "decb5c93189d62",
-      "e39d636c43c89c",
-      "e76c11837a6a46",
-      "f13818a1102be1",
-      "f1b016b1596dae",
-      "f3c3fe7ca6b372",
-      "f3d63ac9f66653",
-      "f53c4ff57787ea",
-      "fc94d14daf2f1a",
-      "fdd9e088b70cd0"
+      "06715df6a6cdbc",
+      "08325ebeec7a2d",
+      "11da956d188f59",
+      "14d74ddbb54298",
+      "163e9745937987",
+      "1a19b6cccabfde",
+      "1c4ea7a6c7199f",
+      "1c769e9b4e17fd",
+      "1cbe8ed70e179e",
+      "1e17eea94035dc",
+      "1f9328637535a9",
+      "2377f498c2c4c7",
+      "23a5a51fb48b41",
+      "28e5dcb2632a14",
+      "2c3f67f73e1f3c",
+      "2e8eafbc75e93c",
+      "33438bcbf02e19",
+      "337d53aa3598c7",
+      "3e7796958eef86",
+      "40b9238b9e4a00",
+      "43cb078414a84d",
+      "4525e44ee6a34d",
+      "47c1e9a03bec59",
+      "495dc1d782994d",
+      "49f69bd74c14e2",
+      "4d8d7dc117b97a",
+      "50486b447f3729",
+      "5600706031303d",
+      "5d1f28e5e619a8",
+      "65640b0572ff4f",
+      "69538c52ad1529",
+      "696b6ddc9cb545",
+      "6a4ac6525a3c57",
+      "6ad5a30601f8e3",
+      "73919eba6244e2",
+      "76d25eded3c170",
+      "7845dc190aa0d0",
+      "7974b9ee211dab",
+      "7a32ebc63a0070",
+      "7f68426697ddd5",
+      "812099eca0c00a",
+      "846782de7e7075",
+      "8509df69a23017",
+      "86b4a87987dbe4",
+      "896e269ae8c242",
+      "897c50f8a87730",
+      "99623a99e69bf6",
+      "9fae2132fe5027",
+      "a91129716bb4a5",
+      "ac2b359428b7c9",
+      "b1c19c208e8b27",
+      "b475002535f1a1",
+      "bae7925ad919c3",
+      "c05bd1d7e95f80",
+      "c1f03cbf35b6cc",
+      "c9ae999c04b1c2",
+      "d0a69ff2864245",
+      "d434efa1aa8e34",
+      "d74e237e94febe",
+      "d7d970e8d0521f",
+      "d961fd71d72f0d",
+      "d9885907e67d63",
+      "db462dbfd87984",
+      "e02d5c64dab1ff",
+      "e079e46290443c",
+      "f360e9a6a44eba",
+      "f37bb4b0875630",
+      "f39bbbe63e1dc1",
+      "fa1b5494193c5d",
+      "fa423acdb6ff97",
+      "fa79ea3df13041",
+      "fc26cbbde1d8f7",
+      "fc28239f78dc24",
+      "fda5b4af01f7a3"
     ],
     "returned_offers": [
-      "d995c4a1368a9d",
-      "998b4fe6bea2da"
+      "2711a7d8214275",
+      "14592615ed0b49",
+      "f4ad1519c8ac6e",
+      "7e0a058f017176",
+      "eabd61542fd1be",
+      "5d892cbe4465a7"
     ]
   },
   "market_log": [
@@ -942,11 +1006,18 @@
       "median_claimed_pct": 44.3,
       "median_vs_fmv_pct": -7.7,
       "strong_or_better": 91
+    },
+    {
+      "at": "2026-11-30T23:22:45+00:00",
+      "skis": 1832,
+      "median_claimed_pct": 44.3,
+      "median_vs_fmv_pct": -7.7,
+      "strong_or_better": 90
     }
   ],
   "counts": {
-    "collected": 2684,
-    "published": 2233,
-    "new": 85
+    "collected": 2646,
+    "published": 2189,
+    "new": 25
   }
 }
