@@ -1,6 +1,6 @@
 {
-  "at": "2026-12-02T07:56:52+00:00",
-  "generated_at": "2026-12-02T07:56:52+00:00",
+  "at": "2026-12-02T15:07:08+00:00",
+  "generated_at": "2026-12-02T15:07:08+00:00",
   "reports": [
     {
       "source_id": "evo",
@@ -11,40 +11,40 @@
       "pages": 0,
       "products_seen": 0,
       "offers": 0,
-      "elapsed_s": 15.5
+      "elapsed_s": 15.8
     },
     {
       "source_id": "geartrade",
       "name": "Geartrade",
-      "status": "failed",
-      "error": "alpine-skis-unmounted page 1: HTTP 429; alpine-skis-w-bindings page 1: HTTP 429; alpine-touring-skis-unmounted page 1: HTTP 429; alpine-touring-skis-w-bindings page 1: HTTP 429; alpine-ski-bindings page 1: HTTP 429; stio page 1: HTTP 429",
+      "status": "partial",
+      "error": "alpine-skis-unmounted page 1: HTTP 429; alpine-skis-w-bindings page 2: HTTP 429; alpine-touring-skis-unmounted page 1: HTTP 429; alpine-touring-skis-w-bindings page 1: HTTP 429; alpine-ski-bindings page 1: HTTP 429; stio page 2: HTTP 429",
       "notes": [],
-      "pages": 0,
-      "products_seen": 0,
-      "offers": 0,
-      "elapsed_s": 46.1
+      "pages": 2,
+      "products_seen": 500,
+      "offers": 320,
+      "elapsed_s": 55.9
     },
     {
       "source_id": "utahskis",
       "name": "Utah Skis",
-      "status": "failed",
-      "error": "demo-skis page 1: HTTP 429; ski-outlet page 1: HTTP 429",
+      "status": "partial",
+      "error": "demo-skis page 1: HTTP 429",
       "notes": [],
-      "pages": 0,
-      "products_seen": 0,
-      "offers": 0,
-      "elapsed_s": 15.4
+      "pages": 1,
+      "products_seen": 31,
+      "offers": 29,
+      "elapsed_s": 15.8
     },
     {
       "source_id": "lonepine",
       "name": "Lone Pine Gear Exchange",
-      "status": "failed",
-      "error": "flat-skis page 1: HTTP 429; demo-skis-1 page 1: HTTP 429",
+      "status": "partial",
+      "error": "flat-skis page 1: HTTP 429",
       "notes": [],
-      "pages": 0,
-      "products_seen": 0,
-      "offers": 0,
-      "elapsed_s": 15.4
+      "pages": 2,
+      "products_seen": 460,
+      "offers": 453,
+      "elapsed_s": 20.1
     },
     {
       "source_id": "eriks",
@@ -55,18 +55,18 @@
       "pages": 0,
       "products_seen": 0,
       "offers": 0,
-      "elapsed_s": 7.8
+      "elapsed_s": 7.9
     },
     {
       "source_id": "gearroom",
       "name": "The Gear Room",
-      "status": "failed",
-      "error": "skis page 1: HTTP 429; ski-board-bindings page 1: HTTP 429",
+      "status": "partial",
+      "error": "ski-board-bindings page 1: HTTP 429",
       "notes": [],
-      "pages": 0,
-      "products_seen": 0,
-      "offers": 0,
-      "elapsed_s": 15.6
+      "pages": 1,
+      "products_seen": 71,
+      "offers": 64,
+      "elapsed_s": 15.8
     },
     {
       "source_id": "jskis",
@@ -77,18 +77,18 @@
       "pages": 0,
       "products_seen": 0,
       "offers": 0,
-      "elapsed_s": 15.4
+      "elapsed_s": 15.7
     },
     {
       "source_id": "4frnt",
       "name": "4FRNT",
-      "status": "failed",
-      "error": "stash page 1: HTTP 429",
+      "status": "ok",
+      "error": null,
       "notes": [],
-      "pages": 0,
-      "products_seen": 0,
-      "offers": 0,
-      "elapsed_s": 7.8
+      "pages": 1,
+      "products_seen": 19,
+      "offers": 16,
+      "elapsed_s": 8.0
     },
     {
       "source_id": "dps",
@@ -99,7 +99,7 @@
       "pages": 0,
       "products_seen": 0,
       "offers": 0,
-      "elapsed_s": 7.8
+      "elapsed_s": 7.9
     },
     {
       "source_id": "moment",
@@ -110,29 +110,29 @@
       "pages": 0,
       "products_seen": 0,
       "offers": 0,
-      "elapsed_s": 15.4
+      "elapsed_s": 15.6
     },
     {
       "source_id": "on3p",
       "name": "ON3P",
-      "status": "failed",
-      "error": "on-sale page 1: HTTP 429; factory-sale page 1: HTTP 429",
+      "status": "ok",
+      "error": null,
       "notes": [],
-      "pages": 0,
-      "products_seen": 0,
-      "offers": 0,
-      "elapsed_s": 15.4
+      "pages": 2,
+      "products_seen": 4,
+      "offers": 4,
+      "elapsed_s": 5.3
     },
     {
       "source_id": "season",
       "name": "Season",
-      "status": "ok",
-      "error": null,
+      "status": "failed",
+      "error": "closeouts-blems page 1: HTTP 429",
       "notes": [],
-      "pages": 1,
-      "products_seen": 1,
+      "pages": 0,
+      "products_seen": 0,
       "offers": 0,
-      "elapsed_s": 3.7
+      "elapsed_s": 7.9
     },
     {
       "source_id": "armada",
@@ -143,7 +143,7 @@
       "pages": 0,
       "products_seen": 0,
       "offers": 0,
-      "elapsed_s": 7.8
+      "elapsed_s": 7.9
     },
     {
       "source_id": "rmu",
@@ -154,18 +154,18 @@
       "pages": 0,
       "products_seen": 0,
       "offers": 0,
-      "elapsed_s": 15.5
+      "elapsed_s": 15.7
     },
     {
       "source_id": "aspen",
       "name": "Aspen Ski and Board",
-      "status": "partial",
-      "error": "outlet-skis page 1: HTTP 429",
+      "status": "failed",
+      "error": "outlet-skis page 1: HTTP 429; sale-mens-skis page 1: HTTP 429",
       "notes": [],
-      "pages": 1,
-      "products_seen": 22,
-      "offers": 22,
-      "elapsed_s": 9.4
+      "pages": 0,
+      "products_seen": 0,
+      "offers": 0,
+      "elapsed_s": 15.7
     },
     {
       "source_id": "coloradoskishop",
@@ -187,17 +187,17 @@
       "pages": 0,
       "products_seen": 0,
       "offers": 0,
-      "elapsed_s": 7.8
+      "elapsed_s": 7.9
     },
     {
       "source_id": "alpineshopvt",
       "name": "Alpine Shop VT",
-      "status": "ok",
-      "error": null,
+      "status": "failed",
+      "error": "ski-sale page 1: HTTP 429",
       "notes": [],
-      "pages": 1,
-      "products_seen": 78,
-      "offers": 16,
+      "pages": 0,
+      "products_seen": 0,
+      "offers": 0,
       "elapsed_s": 7.9
     },
     {
@@ -209,24 +209,48 @@
       "pages": 0,
       "products_seen": 0,
       "offers": 0,
-      "elapsed_s": 7.8
+      "elapsed_s": 7.9
     },
     {
       "source_id": "campsaver",
       "name": "CampSaver",
-      "status": "ok",
-      "error": null,
+      "status": "blocked",
+      "error": "Could not read robots.txt (HTTP 403: the retailer refused the request)",
       "notes": [],
-      "pages": 1,
-      "products_seen": 11,
-      "offers": 11,
-      "elapsed_s": 1.7
+      "pages": 0,
+      "products_seen": 0,
+      "offers": 0,
+      "elapsed_s": 0.2
     }
   ],
   "events": {
-    "new_offers": [],
-    "gone_offers": [],
-    "returned_offers": []
+    "new_offers": [
+      "42c64dc2f607c1",
+      "577d520d52098b",
+      "5f022364cde15c",
+      "c3621072edccc2",
+      "f5d37af38fc889"
+    ],
+    "gone_offers": [
+      "0568d4956e90a7",
+      "07ced06e69f76e",
+      "1677ccd93a3e99",
+      "35ecdc3153aaf1",
+      "3dc32e35bcd56e",
+      "41d1225ba06afd",
+      "42d6dc7ee6ed26",
+      "7369e2654af9de",
+      "a337c1f244c3fb",
+      "c0e73f11a617cb",
+      "c25d0c7f579f73",
+      "d6137d799171d5",
+      "ec82b29526608e"
+    ],
+    "returned_offers": [
+      "5c3f3cd8fa2de5",
+      "0535d9e89579cc",
+      "29b5f0ad0a0e9b"
+    ]
   },
   "market_log": [
     {
@@ -914,11 +938,18 @@
       "median_claimed_pct": 44.3,
       "median_vs_fmv_pct": -7.7,
       "strong_or_better": 101
+    },
+    {
+      "at": "2026-12-02T15:07:08+00:00",
+      "skis": 1764,
+      "median_claimed_pct": 44.4,
+      "median_vs_fmv_pct": -7.7,
+      "strong_or_better": 98
     }
   ],
   "counts": {
-    "collected": 2567,
-    "published": 2118,
-    "new": 23
+    "collected": 2562,
+    "published": 2113,
+    "new": 27
   }
 }
