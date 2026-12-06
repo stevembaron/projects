@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-05T18:45:50+00:00",
+  "generated_at": "2026-12-06T00:01:34+00:00",
   "house": {
     "ski": {
       "kind": "ski",
       "headline": "1 strong deal in 168–172 cm; best is Black Diamond Helio Carbon 95 at $408",
-      "dek": "We checked 877 discounted skis across 9 stores; 94 are in your size and budget.",
+      "dek": "We checked 899 discounted skis across 10 stores; 99 are in your size and budget.",
       "sections": [
         {
           "title": "Best of today",
@@ -52,10 +52,6 @@
               "ref": "8663b34272d603"
             },
             {
-              "text": "New: Blizzard Sheeva 10 at Geartrade, $356.",
-              "ref": "03a5d4807631ea"
-            },
-            {
               "text": "127 listings sold or came down this week.",
               "ref": null
             }
@@ -66,20 +62,20 @@
           "title": "Close to a buy",
           "lines": [
             {
+              "text": "2026 Nordica Enforcer 99 at Alpine Shop VT is $500 in 173 cm; it becomes a strong deal at about $470 (6% lower).",
+              "ref": "344c90011bdb4f"
+            },
+            {
+              "text": "2026 Nordica Unleashed 108 at Alpine Shop VT is $500 in 174 cm; it becomes a strong deal at about $470 (6% lower).",
+              "ref": "48545d884b7ed4"
+            },
+            {
               "text": "2026 Rossignol Sender Soul 92 at Colorado Ski Shop is $350 in 166 cm; it becomes a strong deal at about $325 (7% lower).",
               "ref": "4f55e93755f99d"
             },
             {
-              "text": "2026 Head Kore 106 Ti at evo is $483 in 170 cm; it becomes a strong deal at about $445 (8% lower).",
-              "ref": "0c5dfa739a3452"
-            },
-            {
-              "text": "2026 Rossignol Super Black Ops at evo is $427 in 172 cm; it becomes a strong deal at about $390 (9% lower).",
-              "ref": "78ed3fd0c1355f"
-            },
-            {
-              "text": "2026 K2 Wayback 89 Touring at Aspen Ski and Board is $450 in 174 cm; it becomes a strong deal at about $410 (9% lower).",
-              "ref": "93bcea4f3b2558"
+              "text": "2026 Nordica Enforcer 94 at Alpine Shop VT is $480 in 167 cm; it becomes a strong deal at about $445 (7% lower).",
+              "ref": "f5ce4d8c23f0a9"
             }
           ],
           "refs": []
@@ -88,7 +84,7 @@
           "title": "Market notes",
           "lines": [
             {
-              "text": "Most strong prices: Geartrade (36), evo (17), Colorado Ski Shop (2).",
+              "text": "Most strong prices: Geartrade (36), evo (17), Aspen Ski and Board (2).",
               "ref": null
             },
             {
@@ -96,11 +92,11 @@
               "ref": null
             },
             {
-              "text": "In your size and budget, the most choice is from Elan (15), Rossignol (12), Dynastar (10).",
+              "text": "In your size and budget, the most choice is from Elan (15), Rossignol (12), Salomon (10).",
               "ref": null
             },
             {
-              "text": "43 of the 94 fitting skis are demo, resale or blemished stock.",
+              "text": "43 of the 99 fitting skis are demo, resale or blemished stock.",
               "ref": null
             }
           ],
@@ -140,7 +136,7 @@
               "ref": null
             },
             {
-              "text": "Utah Skis: failed (demo-skis page 1: HTTP 429; ski-outlet page 1: HTTP 429).",
+              "text": "Utah Skis: partial (ski-outlet page 1: HTTP 429).",
               "ref": null
             },
             {
@@ -164,11 +160,15 @@
               "ref": null
             },
             {
-              "text": "Moment: failed (on-sale page 1: HTTP 429; cosmeticblems page 1: HTTP 429).",
+              "text": "DPS: failed (skis page 1: HTTP 429).",
               "ref": null
             },
             {
-              "text": "ON3P: failed (on-sale page 1: HTTP 429; factory-sale page 1: HTTP 429).",
+              "text": "Moment: partial (on-sale page 1: HTTP 429).",
+              "ref": null
+            },
+            {
+              "text": "ON3P: partial (on-sale page 1: HTTP 429).",
               "ref": null
             },
             {
@@ -176,15 +176,11 @@
               "ref": null
             },
             {
-              "text": "Armada: failed (outlet-skis page 1: HTTP 429).",
+              "text": "RMU: partial (garage-sale page 1: HTTP 429).",
               "ref": null
             },
             {
-              "text": "RMU: failed (garage-sale page 1: HTTP 429; blemished-sale-skis page 1: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "Aspen Ski and Board: failed (outlet-skis page 1: HTTP 429; sale-mens-skis page 1: HTTP 429).",
+              "text": "Aspen Ski and Board: partial (sale-mens-skis page 1: HTTP 429).",
               "ref": null
             },
             {
@@ -193,10 +189,6 @@
             },
             {
               "text": "Outdoor Gear Exchange: failed (alpine-skis page 1: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "Alpine Shop VT: failed (ski-sale page 1: HTTP 429).",
               "ref": null
             },
             {
@@ -211,7 +203,7 @@
           "refs": []
         }
       ],
-      "generated_at": "2026-12-05T18:45:50+00:00",
+      "generated_at": "2026-12-06T00:01:34+00:00",
       "author": "house"
     },
     "clothing": {
@@ -241,7 +233,7 @@
               "ref": null
             },
             {
-              "text": "Utah Skis: failed (demo-skis page 1: HTTP 429; ski-outlet page 1: HTTP 429).",
+              "text": "Utah Skis: partial (ski-outlet page 1: HTTP 429).",
               "ref": null
             },
             {
@@ -265,11 +257,15 @@
               "ref": null
             },
             {
-              "text": "Moment: failed (on-sale page 1: HTTP 429; cosmeticblems page 1: HTTP 429).",
+              "text": "DPS: failed (skis page 1: HTTP 429).",
               "ref": null
             },
             {
-              "text": "ON3P: failed (on-sale page 1: HTTP 429; factory-sale page 1: HTTP 429).",
+              "text": "Moment: partial (on-sale page 1: HTTP 429).",
+              "ref": null
+            },
+            {
+              "text": "ON3P: partial (on-sale page 1: HTTP 429).",
               "ref": null
             },
             {
@@ -277,15 +273,11 @@
               "ref": null
             },
             {
-              "text": "Armada: failed (outlet-skis page 1: HTTP 429).",
+              "text": "RMU: partial (garage-sale page 1: HTTP 429).",
               "ref": null
             },
             {
-              "text": "RMU: failed (garage-sale page 1: HTTP 429; blemished-sale-skis page 1: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "Aspen Ski and Board: failed (outlet-skis page 1: HTTP 429; sale-mens-skis page 1: HTTP 429).",
+              "text": "Aspen Ski and Board: partial (sale-mens-skis page 1: HTTP 429).",
               "ref": null
             },
             {
@@ -294,10 +286,6 @@
             },
             {
               "text": "Outdoor Gear Exchange: failed (alpine-skis page 1: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "Alpine Shop VT: failed (ski-sale page 1: HTTP 429).",
               "ref": null
             },
             {
@@ -312,13 +300,13 @@
           "refs": []
         }
       ],
-      "generated_at": "2026-12-05T18:45:50+00:00",
+      "generated_at": "2026-12-06T00:01:34+00:00",
       "author": "house"
     },
     "family": {
       "kind": "ski",
       "headline": "14 strong deals in 154–160 cm; best is 2027 Salomon QST 106 at $492",
-      "dek": "We checked 877 discounted skis across 9 stores; 177 are in your size and budget.",
+      "dek": "We checked 899 discounted skis across 10 stores; 186 are in your size and budget.",
       "sections": [
         {
           "title": "Best of today",
@@ -328,16 +316,16 @@
               "ref": "99888328d0ec65"
             },
             {
-              "text": "2026 Rossignol Rallybird Soul 102 at evo, $340 in 156 cm; about $115 under our fair-price estimate; matches your watch list.",
+              "text": "2026 Rossignol Rallybird Soul 102 at evo, $340 in 156 cm; about $107 under our fair-price estimate; matches your watch list.",
               "ref": "8cb76fedd3aeae"
-            },
-            {
-              "text": "2026 Volkl M7 Mantra W at Colorado Ski Shop, $500 in 156 cm; about $183 under our fair-price estimate.",
-              "ref": "d9855e09464772"
             },
             {
               "text": "2026 Armada Declivity 88 C at evo, $312 in 160 cm; about $111 under our fair-price estimate.",
               "ref": "7ade6e85e49754"
+            },
+            {
+              "text": "2026 Elan Ripstick 94 Black Edition at evo, $463 in 154 cm; about $136 under our fair-price estimate; matches your watch list.",
+              "ref": "a14395f0f86f3c"
             }
           ],
           "refs": []
@@ -366,10 +354,6 @@
               "ref": "8663b34272d603"
             },
             {
-              "text": "New: Blizzard Sheeva 10 at Geartrade, $356.",
-              "ref": "03a5d4807631ea"
-            },
-            {
               "text": "127 listings sold or came down this week.",
               "ref": null
             }
@@ -384,16 +368,16 @@
               "ref": "af63e0d31ce288"
             },
             {
+              "text": "2026 Volkl M7 Mantra W at Colorado Ski Shop is $500 in 156 cm; it becomes a strong deal at about $495 (1% lower).",
+              "ref": "d9855e09464772"
+            },
+            {
               "text": "2026 Dynastar M-Menace 90 at Geartrade is $164 in 160 cm; it becomes a strong deal at about $160 (2% lower).",
               "ref": "7139b5547478d5"
             },
             {
               "text": "2027 Salomon Départ. Ten at evo is $304 in 153 cm; it becomes a strong deal at about $295 (3% lower).",
               "ref": "b61f4e376fbad3"
-            },
-            {
-              "text": "2026 Head Kore 87 Ti W at Colorado Ski Shop is $400 in 156 cm; it becomes a strong deal at about $375 (6% lower).",
-              "ref": "628be56cc3b285"
             }
           ],
           "refs": []
@@ -402,7 +386,7 @@
           "title": "Market notes",
           "lines": [
             {
-              "text": "Most strong prices: Geartrade (36), evo (17), Colorado Ski Shop (2).",
+              "text": "Most strong prices: Geartrade (36), evo (17), Aspen Ski and Board (2).",
               "ref": null
             },
             {
@@ -410,11 +394,11 @@
               "ref": null
             },
             {
-              "text": "In your size and budget, the most choice is from Dynastar (26), Rossignol (23), Salomon (19).",
+              "text": "In your size and budget, the most choice is from Dynastar (26), Rossignol (25), Salomon (20).",
               "ref": null
             },
             {
-              "text": "63 of the 177 fitting skis are demo, resale or blemished stock.",
+              "text": "63 of the 186 fitting skis are demo, resale or blemished stock.",
               "ref": null
             }
           ],
@@ -454,7 +438,7 @@
               "ref": null
             },
             {
-              "text": "Utah Skis: failed (demo-skis page 1: HTTP 429; ski-outlet page 1: HTTP 429).",
+              "text": "Utah Skis: partial (ski-outlet page 1: HTTP 429).",
               "ref": null
             },
             {
@@ -478,11 +462,15 @@
               "ref": null
             },
             {
-              "text": "Moment: failed (on-sale page 1: HTTP 429; cosmeticblems page 1: HTTP 429).",
+              "text": "DPS: failed (skis page 1: HTTP 429).",
               "ref": null
             },
             {
-              "text": "ON3P: failed (on-sale page 1: HTTP 429; factory-sale page 1: HTTP 429).",
+              "text": "Moment: partial (on-sale page 1: HTTP 429).",
+              "ref": null
+            },
+            {
+              "text": "ON3P: partial (on-sale page 1: HTTP 429).",
               "ref": null
             },
             {
@@ -490,15 +478,11 @@
               "ref": null
             },
             {
-              "text": "Armada: failed (outlet-skis page 1: HTTP 429).",
+              "text": "RMU: partial (garage-sale page 1: HTTP 429).",
               "ref": null
             },
             {
-              "text": "RMU: failed (garage-sale page 1: HTTP 429; blemished-sale-skis page 1: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "Aspen Ski and Board: failed (outlet-skis page 1: HTTP 429; sale-mens-skis page 1: HTTP 429).",
+              "text": "Aspen Ski and Board: partial (sale-mens-skis page 1: HTTP 429).",
               "ref": null
             },
             {
@@ -507,10 +491,6 @@
             },
             {
               "text": "Outdoor Gear Exchange: failed (alpine-skis page 1: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "Alpine Shop VT: failed (ski-sale page 1: HTTP 429).",
               "ref": null
             },
             {
@@ -525,7 +505,7 @@
           "refs": []
         }
       ],
-      "generated_at": "2026-12-05T18:45:50+00:00",
+      "generated_at": "2026-12-06T00:01:34+00:00",
       "author": "house"
     }
   }
