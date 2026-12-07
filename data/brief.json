@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-07T00:12:13+00:00",
+  "generated_at": "2026-12-07T23:48:07+00:00",
   "house": {
     "ski": {
       "kind": "ski",
-      "headline": "Nothing to pounce on. 21 skis in 168–172 cm worth watching",
-      "dek": "We checked 1,627 discounted skis across 16 stores; 176 are in your size and budget. None is cheap enough to call a strong deal yet, so the useful news today is in what moved and what is close.",
+      "headline": "3 strong deals in 168–172 cm; best is 2026 Rossignol Sender Soul 102 at $380",
+      "dek": "We checked 1,628 discounted skis across 16 stores; 176 are in your size and budget.",
       "sections": [
         {
-          "title": "Worth watching",
+          "title": "Best of today",
           "lines": [
             {
-              "text": "Rossignol Escaper 87 Touring at Geartrade, $197 in 174 cm; about $123 under our fair-price estimate; but built light for touring; less damp on resort snow.",
-              "ref": "55738a323f2419"
-            },
-            {
-              "text": "2026 Rossignol Sender Soul 102 at Lone Pine Gear Exchange, $380 in 172 cm; about $117 under our fair-price estimate; playful and easy to pivot or slarve; but close to your Rossignol Sender Soul 102.",
+              "text": "2026 Rossignol Sender Soul 102 at Lone Pine Gear Exchange, $380 in 172 cm; about $140 under our fair-price estimate; playful and easy to pivot or slarve; but close to your Rossignol Sender Soul 102.",
               "ref": "c4730a5ef38e7d"
             },
             {
-              "text": "2026 Rossignol Sender Soul 102 at Lone Pine Gear Exchange, $380 in 172 cm; about $117 under our fair-price estimate; playful and easy to pivot or slarve; but close to your Rossignol Sender Soul 102.",
+              "text": "2026 Rossignol Sender Soul 102 at Lone Pine Gear Exchange, $380 in 172 cm; about $140 under our fair-price estimate; playful and easy to pivot or slarve; but close to your Rossignol Sender Soul 102.",
               "ref": "5d0d8d88d1295b"
             },
             {
-              "text": "2026 Fischer Ranger 102 at Lone Pine Gear Exchange, $430 in 169 cm; about $159 under our fair-price estimate; includes adjustable demo bindings; but close to your Rossignol Sender Soul 102.",
-              "ref": "8b0cf561771cd7"
+              "text": "Black Diamond Helio Carbon 95 at Geartrade, $408 in 169 cm; about $145 under our fair-price estimate; but built light for touring; less damp on resort snow.",
+              "ref": "cae3442c3602e6"
+            },
+            {
+              "text": "Rossignol Escaper 87 Touring at Geartrade, $197 in 174 cm; about $123 under our fair-price estimate; but built light for touring; less damp on resort snow.",
+              "ref": "55738a323f2419"
             }
           ],
           "refs": []
@@ -66,20 +66,20 @@
           "title": "Close to a buy",
           "lines": [
             {
-              "text": "2026 Nordica Enforcer 99 at Alpine Shop VT is $500 in 173 cm; it becomes a strong deal at about $480 (4% lower).",
-              "ref": "344c90011bdb4f"
-            },
-            {
               "text": "2023 Blizzard Brahma 82 SP at Lone Pine Gear Exchange is $120 in 166 cm; it becomes a strong deal at about $115 (4% lower).",
               "ref": "b5d3b7d6646c6e"
+            },
+            {
+              "text": "2026 Nordica Enforcer 99 at Alpine Shop VT is $500 in 173 cm; it becomes a strong deal at about $470 (6% lower).",
+              "ref": "344c90011bdb4f"
             },
             {
               "text": "2026 Nordica Unleashed 108 at Alpine Shop VT is $500 in 174 cm; it becomes a strong deal at about $470 (6% lower).",
               "ref": "48545d884b7ed4"
             },
             {
-              "text": "Black Diamond Helio Carbon 88 at Geartrade is $396 in 170 cm; it becomes a strong deal at about $370 (7% lower).",
-              "ref": "cd0473c26b0bc2"
+              "text": "2024 Dynastar M-Pro 99 at Lone Pine Gear Exchange is $280 in 170 cm; it becomes a strong deal at about $260 (7% lower).",
+              "ref": "81b0d71b37f4a0"
             }
           ],
           "refs": []
@@ -88,7 +88,7 @@
           "title": "Market notes",
           "lines": [
             {
-              "text": "Most strong prices: Lone Pine Gear Exchange (36), Geartrade (29), evo (14).",
+              "text": "Most strong prices: Lone Pine Gear Exchange (36), Geartrade (35), evo (16).",
               "ref": null
             },
             {
@@ -96,11 +96,11 @@
               "ref": null
             },
             {
-              "text": "In your size and budget, the most choice is from Rossignol (36), Dynastar (15), Salomon (14).",
+              "text": "In your size and budget, the most choice is from Rossignol (37), Dynastar (15), Salomon (14).",
               "ref": null
             },
             {
-              "text": "95 of the 176 fitting skis are demo, resale or blemished stock.",
+              "text": "96 of the 176 fitting skis are demo, resale or blemished stock.",
               "ref": null
             }
           ],
@@ -118,12 +118,12 @@
               "ref": "2ab67c884419b3"
             },
             {
-              "text": "2027 Salomon QST 106 at evo, $850 (score 89): over your $500 budget.",
-              "ref": "99888328d0ec65"
-            },
-            {
               "text": "2026 Atomic Maven 103 CTI at Lone Pine Gear Exchange, $400 (score 88): women's-specific model.",
               "ref": "4c0bf24e2ccf78"
+            },
+            {
+              "text": "2027 Salomon QST 106 at evo, $850 (score 86): over your $500 budget.",
+              "ref": "99888328d0ec65"
             }
           ],
           "refs": []
@@ -132,6 +132,66 @@
           "title": "Coverage",
           "lines": [
             {
+              "text": "evo: failed (sale-skis page 1: HTTP 429; used-skis page 1: HTTP 429).",
+              "ref": null
+            },
+            {
+              "text": "Geartrade: partial (alpine-skis-unmounted page 1: HTTP 429; alpine-skis-w-bindings page 1: HTTP 429; alpine-touring-skis-unmounted page 1: H).",
+              "ref": null
+            },
+            {
+              "text": "Utah Skis: failed (demo-skis page 1: HTTP 429; ski-outlet page 1: HTTP 429).",
+              "ref": null
+            },
+            {
+              "text": "Lone Pine Gear Exchange: failed (flat-skis page 1: HTTP 429; demo-skis-1 page 1: HTTP 429).",
+              "ref": null
+            },
+            {
+              "text": "ERIK'S: failed (downhill-skis page 1: HTTP 429).",
+              "ref": null
+            },
+            {
+              "text": "The Gear Room: failed (skis page 1: HTTP 429; ski-board-bindings page 1: HTTP 429).",
+              "ref": null
+            },
+            {
+              "text": "4FRNT: failed (stash page 1: HTTP 429).",
+              "ref": null
+            },
+            {
+              "text": "DPS: failed (skis page 1: HTTP 429).",
+              "ref": null
+            },
+            {
+              "text": "Moment: failed (on-sale page 1: HTTP 429; cosmeticblems page 1: HTTP 429).",
+              "ref": null
+            },
+            {
+              "text": "ON3P: failed (on-sale page 1: HTTP 429; factory-sale page 1: HTTP 429).",
+              "ref": null
+            },
+            {
+              "text": "Armada: failed (outlet-skis page 1: HTTP 429).",
+              "ref": null
+            },
+            {
+              "text": "RMU: failed (garage-sale page 1: HTTP 429; blemished-sale-skis page 1: HTTP 429).",
+              "ref": null
+            },
+            {
+              "text": "Aspen Ski and Board: partial (outlet-skis page 1: HTTP 429).",
+              "ref": null
+            },
+            {
+              "text": "Colorado Ski Shop: failed (sale-skis page 1: HTTP 429).",
+              "ref": null
+            },
+            {
+              "text": "Outdoor Gear Exchange: failed (alpine-skis page 1: HTTP 429).",
+              "ref": null
+            },
+            {
               "text": "CampSaver: blocked (Could not read robots.txt (HTTP 403: the retailer refused the request)).",
               "ref": null
             }
@@ -139,7 +199,7 @@
           "refs": []
         }
       ],
-      "generated_at": "2026-12-07T00:12:13+00:00",
+      "generated_at": "2026-12-07T23:48:07+00:00",
       "author": "house"
     },
     "clothing": {
@@ -173,16 +233,16 @@
           "title": "What moved",
           "lines": [
             {
-              "text": "Stio OPR Shorts (Geartrade) dropped $2.49 to $40 (6%).",
-              "ref": "074908a2e36018"
-            },
-            {
               "text": "Stio Divide Polo (Geartrade) dropped $0.99 to $22 (4%).",
               "ref": "05558bb0620392"
             },
             {
-              "text": "Stio LS Tech Shirt (Geartrade) dropped $1.48 to $34 (4%).",
-              "ref": "ad3c7662f11f38"
+              "text": "Stio Hagen Trail Shirt (Geartrade) dropped $2.17 to $56 (4%).",
+              "ref": "494d3746ef17e2"
+            },
+            {
+              "text": "Stio Glide Power Stretch Full-Zip Hoodie (Geartrade) dropped $2.60 to $70 (4%).",
+              "ref": "7ae3742d6b5d78"
             },
             {
               "text": "New: Stio Rivet Cord Pants at Geartrade, $56.",
@@ -257,6 +317,66 @@
           "title": "Coverage",
           "lines": [
             {
+              "text": "evo: failed (sale-skis page 1: HTTP 429; used-skis page 1: HTTP 429).",
+              "ref": null
+            },
+            {
+              "text": "Geartrade: partial (alpine-skis-unmounted page 1: HTTP 429; alpine-skis-w-bindings page 1: HTTP 429; alpine-touring-skis-unmounted page 1: H).",
+              "ref": null
+            },
+            {
+              "text": "Utah Skis: failed (demo-skis page 1: HTTP 429; ski-outlet page 1: HTTP 429).",
+              "ref": null
+            },
+            {
+              "text": "Lone Pine Gear Exchange: failed (flat-skis page 1: HTTP 429; demo-skis-1 page 1: HTTP 429).",
+              "ref": null
+            },
+            {
+              "text": "ERIK'S: failed (downhill-skis page 1: HTTP 429).",
+              "ref": null
+            },
+            {
+              "text": "The Gear Room: failed (skis page 1: HTTP 429; ski-board-bindings page 1: HTTP 429).",
+              "ref": null
+            },
+            {
+              "text": "4FRNT: failed (stash page 1: HTTP 429).",
+              "ref": null
+            },
+            {
+              "text": "DPS: failed (skis page 1: HTTP 429).",
+              "ref": null
+            },
+            {
+              "text": "Moment: failed (on-sale page 1: HTTP 429; cosmeticblems page 1: HTTP 429).",
+              "ref": null
+            },
+            {
+              "text": "ON3P: failed (on-sale page 1: HTTP 429; factory-sale page 1: HTTP 429).",
+              "ref": null
+            },
+            {
+              "text": "Armada: failed (outlet-skis page 1: HTTP 429).",
+              "ref": null
+            },
+            {
+              "text": "RMU: failed (garage-sale page 1: HTTP 429; blemished-sale-skis page 1: HTTP 429).",
+              "ref": null
+            },
+            {
+              "text": "Aspen Ski and Board: partial (outlet-skis page 1: HTTP 429).",
+              "ref": null
+            },
+            {
+              "text": "Colorado Ski Shop: failed (sale-skis page 1: HTTP 429).",
+              "ref": null
+            },
+            {
+              "text": "Outdoor Gear Exchange: failed (alpine-skis page 1: HTTP 429).",
+              "ref": null
+            },
+            {
               "text": "CampSaver: blocked (Could not read robots.txt (HTTP 403: the retailer refused the request)).",
               "ref": null
             }
@@ -264,32 +384,32 @@
           "refs": []
         }
       ],
-      "generated_at": "2026-12-07T00:12:13+00:00",
+      "generated_at": "2026-12-07T23:48:07+00:00",
       "author": "house"
     },
     "family": {
       "kind": "ski",
-      "headline": "Buy now: 2027 Salomon QST 106, $492 at evo",
-      "dek": "We checked 1,627 discounted skis across 16 stores; 301 are in your size and budget.",
+      "headline": "27 strong deals in 154–160 cm; best is 2026 Atomic Maven 103 CTI at $400",
+      "dek": "We checked 1,628 discounted skis across 16 stores; 302 are in your size and budget.",
       "sections": [
         {
           "title": "Best of today",
           "lines": [
             {
-              "text": "2027 Salomon QST 106 at evo, $492 in 157 cm; about $282 under our fair-price estimate.",
-              "ref": "99888328d0ec65"
-            },
-            {
-              "text": "2026 Rossignol Rallybird Soul 102 at evo, $340 in 156 cm; about $119 under our fair-price estimate; matches your watch list.",
-              "ref": "8cb76fedd3aeae"
-            },
-            {
               "text": "2026 Atomic Maven 103 CTI at Lone Pine Gear Exchange, $400 in 162 cm; about $234 under our fair-price estimate.",
               "ref": "4c0bf24e2ccf78"
             },
             {
-              "text": "2026 Rossignol Sender Soul 102 at Lone Pine Gear Exchange, $380 in 156 cm; about $117 under our fair-price estimate.",
+              "text": "2027 Salomon QST 106 at evo, $492 in 157 cm; about $244 under our fair-price estimate.",
+              "ref": "99888328d0ec65"
+            },
+            {
+              "text": "2026 Rossignol Sender Soul 102 at Lone Pine Gear Exchange, $380 in 156 cm; about $140 under our fair-price estimate.",
               "ref": "5d0d8d88d1295b"
+            },
+            {
+              "text": "2026 Rossignol Rallybird Soul 102 at Lone Pine Gear Exchange, $380 in 156 cm; about $140 under our fair-price estimate; matches your watch list.",
+              "ref": "00be93c3cc3f95"
             }
           ],
           "refs": []
@@ -332,20 +452,20 @@
           "title": "Close to a buy",
           "lines": [
             {
-              "text": "2026 Rossignol Rallybird Soul 102 at Lone Pine Gear Exchange is $380 in 156 cm; it becomes a strong deal at about $375 (1% lower).",
-              "ref": "00be93c3cc3f95"
-            },
-            {
-              "text": "2026 Rossignol Rallybird Soul 102 at Lone Pine Gear Exchange is $380 in 156 cm; it becomes a strong deal at about $375 (1% lower).",
-              "ref": "23b330a57edab8"
-            },
-            {
-              "text": "2026 Head Kore 93 Ti W at evo is $315 in 156 cm; it becomes a strong deal at about $305 (3% lower).",
-              "ref": "0d36cc9806228b"
+              "text": "2026 Dynastar M-Pro 98 at evo is $447 in 154 cm; it becomes a strong deal at about $445 (0% lower).",
+              "ref": "af63e0d31ce288"
             },
             {
               "text": "2026 Dynastar M-Menace 90 at Geartrade is $164 in 160 cm; it becomes a strong deal at about $160 (2% lower).",
               "ref": "7139b5547478d5"
+            },
+            {
+              "text": "2027 Salomon Départ. Ten at evo is $304 in 153 cm; it becomes a strong deal at about $295 (3% lower).",
+              "ref": "b61f4e376fbad3"
+            },
+            {
+              "text": "2023 Blizzard Brahma 82 SP at Lone Pine Gear Exchange is $120 in 159 cm; it becomes a strong deal at about $115 (4% lower).",
+              "ref": "b5d3b7d6646c6e"
             }
           ],
           "refs": []
@@ -354,7 +474,7 @@
           "title": "Market notes",
           "lines": [
             {
-              "text": "Most strong prices: Lone Pine Gear Exchange (36), Geartrade (29), evo (14).",
+              "text": "Most strong prices: Lone Pine Gear Exchange (36), Geartrade (35), evo (16).",
               "ref": null
             },
             {
@@ -362,11 +482,11 @@
               "ref": null
             },
             {
-              "text": "In your size and budget, the most choice is from Rossignol (59), Dynastar (35), Elan (25).",
+              "text": "In your size and budget, the most choice is from Rossignol (60), Dynastar (35), Elan (25).",
               "ref": null
             },
             {
-              "text": "146 of the 301 fitting skis are demo, resale or blemished stock.",
+              "text": "147 of the 302 fitting skis are demo, resale or blemished stock.",
               "ref": null
             }
           ],
@@ -398,6 +518,66 @@
           "title": "Coverage",
           "lines": [
             {
+              "text": "evo: failed (sale-skis page 1: HTTP 429; used-skis page 1: HTTP 429).",
+              "ref": null
+            },
+            {
+              "text": "Geartrade: partial (alpine-skis-unmounted page 1: HTTP 429; alpine-skis-w-bindings page 1: HTTP 429; alpine-touring-skis-unmounted page 1: H).",
+              "ref": null
+            },
+            {
+              "text": "Utah Skis: failed (demo-skis page 1: HTTP 429; ski-outlet page 1: HTTP 429).",
+              "ref": null
+            },
+            {
+              "text": "Lone Pine Gear Exchange: failed (flat-skis page 1: HTTP 429; demo-skis-1 page 1: HTTP 429).",
+              "ref": null
+            },
+            {
+              "text": "ERIK'S: failed (downhill-skis page 1: HTTP 429).",
+              "ref": null
+            },
+            {
+              "text": "The Gear Room: failed (skis page 1: HTTP 429; ski-board-bindings page 1: HTTP 429).",
+              "ref": null
+            },
+            {
+              "text": "4FRNT: failed (stash page 1: HTTP 429).",
+              "ref": null
+            },
+            {
+              "text": "DPS: failed (skis page 1: HTTP 429).",
+              "ref": null
+            },
+            {
+              "text": "Moment: failed (on-sale page 1: HTTP 429; cosmeticblems page 1: HTTP 429).",
+              "ref": null
+            },
+            {
+              "text": "ON3P: failed (on-sale page 1: HTTP 429; factory-sale page 1: HTTP 429).",
+              "ref": null
+            },
+            {
+              "text": "Armada: failed (outlet-skis page 1: HTTP 429).",
+              "ref": null
+            },
+            {
+              "text": "RMU: failed (garage-sale page 1: HTTP 429; blemished-sale-skis page 1: HTTP 429).",
+              "ref": null
+            },
+            {
+              "text": "Aspen Ski and Board: partial (outlet-skis page 1: HTTP 429).",
+              "ref": null
+            },
+            {
+              "text": "Colorado Ski Shop: failed (sale-skis page 1: HTTP 429).",
+              "ref": null
+            },
+            {
+              "text": "Outdoor Gear Exchange: failed (alpine-skis page 1: HTTP 429).",
+              "ref": null
+            },
+            {
               "text": "CampSaver: blocked (Could not read robots.txt (HTTP 403: the retailer refused the request)).",
               "ref": null
             }
@@ -405,7 +585,7 @@
           "refs": []
         }
       ],
-      "generated_at": "2026-12-07T00:12:13+00:00",
+      "generated_at": "2026-12-07T23:48:07+00:00",
       "author": "house"
     }
   }
