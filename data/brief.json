@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-08T06:05:45+00:00",
+  "generated_at": "2026-12-08T21:55:57+00:00",
   "house": {
     "ski": {
       "kind": "ski",
       "headline": "Nothing to pounce on. 18 skis in 168–172 cm worth watching",
-      "dek": "We checked 1,593 discounted skis across 16 stores; 167 are in your size and budget. None is cheap enough to call a strong deal yet, so the useful news today is in what moved and what is close.",
+      "dek": "We checked 1,591 discounted skis across 16 stores; 165 are in your size and budget. None is cheap enough to call a strong deal yet, so the useful news today is in what moved and what is close.",
       "sections": [
         {
           "title": "Worth watching",
@@ -56,7 +56,7 @@
               "ref": "4aa28f43bfac28"
             },
             {
-              "text": "125 listings sold or came down this week.",
+              "text": "122 listings sold or came down this week.",
               "ref": null
             }
           ],
@@ -92,15 +92,15 @@
               "ref": null
             },
             {
-              "text": "Geartrade has the deepest typical markdown at 55% off list across 454 listings.",
+              "text": "Geartrade has the deepest typical markdown at 55% off list across 452 listings.",
               "ref": null
             },
             {
-              "text": "In your size and budget, the most choice is from Rossignol (37), Salomon (14), Dynastar (13).",
+              "text": "In your size and budget, the most choice is from Rossignol (35), Salomon (14), Dynastar (13).",
               "ref": null
             },
             {
-              "text": "92 of the 167 fitting skis are demo, resale or blemished stock.",
+              "text": "90 of the 165 fitting skis are demo, resale or blemished stock.",
               "ref": null
             }
           ],
@@ -139,13 +139,13 @@
           "refs": []
         }
       ],
-      "generated_at": "2026-12-08T06:05:45+00:00",
+      "generated_at": "2026-12-08T21:55:57+00:00",
       "author": "house"
     },
     "clothing": {
       "kind": "clothing",
       "headline": "2 strong deals; best is Stio Western Logo Tee at $18",
-      "dek": "We checked 287 discounted clothing listings across 1 stores; 51 are in your size and budget.",
+      "dek": "We checked 284 discounted clothing listings across 1 stores; 49 are in your size and budget.",
       "sections": [
         {
           "title": "Best of today",
@@ -197,7 +197,7 @@
               "ref": "db2d24711bd3f4"
             },
             {
-              "text": "20 listings sold or came down this week.",
+              "text": "22 listings sold or came down this week.",
               "ref": null
             }
           ],
@@ -225,11 +225,11 @@
               "ref": null
             },
             {
-              "text": "Geartrade has the deepest typical markdown at 55% off list across 287 listings.",
+              "text": "Geartrade has the deepest typical markdown at 55% off list across 284 listings.",
               "ref": null
             },
             {
-              "text": "In your size and budget, the most choice is from Stio (51).",
+              "text": "In your size and budget, the most choice is from Stio (49).",
               "ref": null
             }
           ],
@@ -268,13 +268,13 @@
           "refs": []
         }
       ],
-      "generated_at": "2026-12-08T06:05:45+00:00",
+      "generated_at": "2026-12-08T21:55:57+00:00",
       "author": "house"
     },
     "family": {
       "kind": "ski",
       "headline": "Buy now: 2027 Salomon QST 106, $492 at evo",
-      "dek": "We checked 1,593 discounted skis across 16 stores; 299 are in your size and budget.",
+      "dek": "We checked 1,591 discounted skis across 16 stores; 299 are in your size and budget.",
       "sections": [
         {
           "title": "Best of today",
@@ -326,7 +326,7 @@
               "ref": "4aa28f43bfac28"
             },
             {
-              "text": "125 listings sold or came down this week.",
+              "text": "122 listings sold or came down this week.",
               "ref": null
             }
           ],
@@ -362,7 +362,7 @@
               "ref": null
             },
             {
-              "text": "Geartrade has the deepest typical markdown at 55% off list across 454 listings.",
+              "text": "Geartrade has the deepest typical markdown at 55% off list across 452 listings.",
               "ref": null
             },
             {
@@ -370,7 +370,7 @@
               "ref": null
             },
             {
-              "text": "144 of the 299 fitting skis are demo, resale or blemished stock.",
+              "text": "145 of the 299 fitting skis are demo, resale or blemished stock.",
               "ref": null
             }
           ],
@@ -409,7 +409,7 @@
           "refs": []
         }
       ],
-      "generated_at": "2026-12-08T06:05:45+00:00",
+      "generated_at": "2026-12-08T21:55:57+00:00",
       "author": "house"
     }
   }
