@@ -1,12 +1,10 @@
 name: Gear deals and site
 # One workflow for everything the deals site needs:
-#  - schedule / manual / external dispatch: collect from every store, then build
+#  - manual collection: collect from every store, then build
 #  - push to main (preferences, code, other sites): rebuild offline
 # Every path ends by deploying GitHub Pages for all sites in the repository.
 on:
-  schedule:
-    - cron: "17 10 * * *"   # 04:17 MDT / 03:17 MST
-    - cron: "17 18 * * *"   # 12:17 MDT / 11:17 MST
+  # Automatic collection paused. Manual collection remains available.
   workflow_dispatch:
     inputs:
       mode:
@@ -14,8 +12,6 @@ on:
         type: choice
         options: [collect, rebuild]
         default: collect
-  repository_dispatch:
-    types: [daily-deals]
   push:
     branches: [main]
 permissions:
