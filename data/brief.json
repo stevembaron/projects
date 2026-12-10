@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-10T00:52:26+00:00",
+  "generated_at": "2026-12-10T07:37:29+00:00",
   "house": {
     "ski": {
       "kind": "ski",
-      "headline": "4 strong deals in 168–172 cm; best is 2026 Rossignol Sender Soul 102 at $380",
-      "dek": "We checked 1,601 discounted skis across 16 stores; 169 are in your size and budget.",
+      "headline": "2 strong deals in 168–172 cm; best is 2026 Fischer Ranger 102 at $299",
+      "dek": "We checked 1,591 discounted skis across 16 stores; 166 are in your size and budget.",
       "sections": [
         {
           "title": "Best of today",
           "lines": [
             {
-              "text": "2026 Rossignol Sender Soul 102 at Lone Pine Gear Exchange, $380 in 172 cm; about $140 under our fair-price estimate; playful and easy to pivot or slarve; but close to your Rossignol Sender Soul 102.",
-              "ref": "c4730a5ef38e7d"
-            },
-            {
-              "text": "2026 Rossignol Sender Soul 102 at Lone Pine Gear Exchange, $380 in 172 cm; about $140 under our fair-price estimate; playful and easy to pivot or slarve; but close to your Rossignol Sender Soul 102.",
-              "ref": "5d0d8d88d1295b"
+              "text": "2026 Fischer Ranger 102 at Lone Pine Gear Exchange, $299 in 169 cm; about $290 under our fair-price estimate; includes adjustable demo bindings; but close to your Rossignol Sender Soul 102.",
+              "ref": "f7aae7fa8d6d2f"
             },
             {
               "text": "2026 Fischer Ranger 108 at Lone Pine Gear Exchange, $349 in 171 cm; about $197 under our fair-price estimate; includes adjustable demo bindings; but demanding: wants speed and precise technique.",
               "ref": "b1ad3a1725b6ac"
             },
             {
-              "text": "Black Diamond Helio Carbon 95 at Geartrade, $408 in 169 cm; about $145 under our fair-price estimate; but built light for touring; less damp on resort snow.",
-              "ref": "cae3442c3602e6"
+              "text": "2026 Fischer Ranger 96 at Lone Pine Gear Exchange, $299 in 173 cm; about $202 under our fair-price estimate; includes adjustable demo bindings; but close to your Blizzard Rustler 9.",
+              "ref": "1572b15ecd2382"
+            },
+            {
+              "text": "2026 Season Forma at evo, $402 in 167 cm; about $183 under our fair-price estimate; but how it skis is unknown for this model.",
+              "ref": "8c74981d455692"
             }
           ],
           "refs": []
@@ -52,8 +52,8 @@
               "ref": "23f7c435dc553b"
             },
             {
-              "text": "New: 2023 Salomon W Stance 88 *Floor Model* at Lone Pine Gear Exchange, $155, scored 58.",
-              "ref": "32b7a6dd8d3ba3"
+              "text": "New: 2027 Blizzard Anomaly 94 at Lone Pine Gear Exchange, $850, scored 56.",
+              "ref": "6bdb2fbed0bed6"
             },
             {
               "text": "122 listings sold or came down this week.",
@@ -74,12 +74,12 @@
               "ref": "f5961b94de3ac0"
             },
             {
-              "text": "2023 Blizzard Brahma 82 SP at Lone Pine Gear Exchange is $120 in 166 cm; it becomes a strong deal at about $115 (4% lower).",
-              "ref": "b5d3b7d6646c6e"
+              "text": "2026 Nordica Enforcer 99 at Alpine Shop VT is $500 in 173 cm; it becomes a strong deal at about $480 (4% lower).",
+              "ref": "344c90011bdb4f"
             },
             {
-              "text": "2026 Nordica Enforcer 99 at Alpine Shop VT is $500 in 173 cm; it becomes a strong deal at about $470 (6% lower).",
-              "ref": "344c90011bdb4f"
+              "text": "2023 Blizzard Brahma 82 SP at Lone Pine Gear Exchange is $120 in 166 cm; it becomes a strong deal at about $115 (4% lower).",
+              "ref": "b5d3b7d6646c6e"
             }
           ],
           "refs": []
@@ -88,7 +88,7 @@
           "title": "Market notes",
           "lines": [
             {
-              "text": "Most strong prices: Lone Pine Gear Exchange (45), Geartrade (35), evo (16).",
+              "text": "Most strong prices: Lone Pine Gear Exchange (43), Geartrade (29), evo (22).",
               "ref": null
             },
             {
@@ -96,11 +96,11 @@
               "ref": null
             },
             {
-              "text": "In your size and budget, the most choice is from Rossignol (37), Salomon (15), Dynastar (14).",
+              "text": "In your size and budget, the most choice is from Rossignol (36), Salomon (14), Dynastar (13).",
               "ref": null
             },
             {
-              "text": "95 of the 169 fitting skis are demo, resale or blemished stock.",
+              "text": "93 of the 166 fitting skis are demo, resale or blemished stock.",
               "ref": null
             }
           ],
@@ -114,12 +114,12 @@
               "ref": "f26761fa9153fd"
             },
             {
-              "text": "2026 Volkl M7 Mantra W at Aspen Ski and Board, $370 (score 89): women's-specific model.",
-              "ref": "db9e2a30710403"
-            },
-            {
               "text": "2026 Dynastar M-Pro 108 Ti F-Team at evo, $415 (score 89): no length between 166 and 174 cm (has 182, 192).",
               "ref": "2ab67c884419b3"
+            },
+            {
+              "text": "2027 Salomon QST 106 at evo, $850 (score 89): over your $500 budget.",
+              "ref": "99888328d0ec65"
             },
             {
               "text": "2026 Fischer W Ranger 96 at Lone Pine Gear Exchange, $199 (score 87): women's-specific model.",
@@ -132,74 +132,6 @@
           "title": "Coverage",
           "lines": [
             {
-              "text": "evo: failed (sale-skis page 1: HTTP 429; used-skis page 1: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "Geartrade: partial (alpine-skis-w-bindings page 1: HTTP 429; alpine-touring-skis-unmounted page 1: HTTP 429; stio page 1: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "Utah Skis: partial (ski-outlet page 1: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "Lone Pine Gear Exchange: partial (flat-skis page 1: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "ERIK'S: partial (downhill-skis page 2: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "The Gear Room: partial (skis page 1: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "J Skis: failed (secret-stash page 1: HTTP 429; 2025-blemishes page 1: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "4FRNT: failed (stash page 1: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "DPS: failed (skis page 1: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "Moment: failed (on-sale page 1: HTTP 429; cosmeticblems page 1: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "ON3P: failed (on-sale page 1: HTTP 429; factory-sale page 1: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "Season: failed (closeouts-blems page 1: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "RMU: failed (garage-sale page 1: HTTP 429; blemished-sale-skis page 1: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "Aspen Ski and Board: failed (outlet-skis page 1: HTTP 429; sale-mens-skis page 1: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "Colorado Ski Shop: failed (sale-skis page 1: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "Alpine Shop VT: failed (ski-sale page 1: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "Cripple Creek Backcountry: failed (sale-skis page 1: HTTP 429).",
-              "ref": null
-            },
-            {
               "text": "CampSaver: blocked (Could not read robots.txt (HTTP 403: the retailer refused the request)).",
               "ref": null
             }
@@ -207,13 +139,13 @@
           "refs": []
         }
       ],
-      "generated_at": "2026-12-10T00:52:26+00:00",
+      "generated_at": "2026-12-10T07:37:29+00:00",
       "author": "house"
     },
     "clothing": {
       "kind": "clothing",
       "headline": "2 strong deals; best is Stio Western Logo Tee at $18",
-      "dek": "We checked 284 discounted clothing listings across 1 stores; 49 are in your size and budget.",
+      "dek": "We checked 282 discounted clothing listings across 1 stores; 49 are in your size and budget.",
       "sections": [
         {
           "title": "Best of today",
@@ -231,7 +163,7 @@
               "ref": "9ce2a661b85dd8"
             },
             {
-              "text": "Stio Eddy Technical Western Shirt at Geartrade, $39 in M; 69% off list; your size (M).",
+              "text": "Stio Eddy Technical Western Shirt at Geartrade, $38 in M; 71% off list; your size (M).",
               "ref": "3298bc48e23a4a"
             }
           ],
@@ -245,24 +177,12 @@
               "ref": "074908a2e36018"
             },
             {
-              "text": "Stio Divide Polo (Geartrade) dropped $0.99 to $22 (4%).",
+              "text": "Stio Divide Polo (Geartrade) dropped $0.98 to $21 (4%).",
               "ref": "05558bb0620392"
             },
             {
               "text": "Stio LS Tech Shirt (Geartrade) dropped $1.49 to $33 (4%).",
               "ref": "ad3c7662f11f38"
-            },
-            {
-              "text": "New: Stio CFS Board Pant at Geartrade, $28.",
-              "ref": "b75e2aebbcbf64"
-            },
-            {
-              "text": "New: Stio Hiking Shorts at Geartrade, $28.",
-              "ref": "db2d24711bd3f4"
-            },
-            {
-              "text": "New: Stio Environ Bib at Geartrade, $234.",
-              "ref": "352f4226b498b6"
             },
             {
               "text": "22 listings sold or came down this week.",
@@ -293,7 +213,7 @@
               "ref": null
             },
             {
-              "text": "Geartrade has the deepest typical markdown at 55% off list across 284 listings.",
+              "text": "Geartrade has the deepest typical markdown at 55% off list across 282 listings.",
               "ref": null
             },
             {
@@ -329,74 +249,6 @@
           "title": "Coverage",
           "lines": [
             {
-              "text": "evo: failed (sale-skis page 1: HTTP 429; used-skis page 1: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "Geartrade: partial (alpine-skis-w-bindings page 1: HTTP 429; alpine-touring-skis-unmounted page 1: HTTP 429; stio page 1: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "Utah Skis: partial (ski-outlet page 1: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "Lone Pine Gear Exchange: partial (flat-skis page 1: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "ERIK'S: partial (downhill-skis page 2: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "The Gear Room: partial (skis page 1: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "J Skis: failed (secret-stash page 1: HTTP 429; 2025-blemishes page 1: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "4FRNT: failed (stash page 1: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "DPS: failed (skis page 1: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "Moment: failed (on-sale page 1: HTTP 429; cosmeticblems page 1: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "ON3P: failed (on-sale page 1: HTTP 429; factory-sale page 1: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "Season: failed (closeouts-blems page 1: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "RMU: failed (garage-sale page 1: HTTP 429; blemished-sale-skis page 1: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "Aspen Ski and Board: failed (outlet-skis page 1: HTTP 429; sale-mens-skis page 1: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "Colorado Ski Shop: failed (sale-skis page 1: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "Alpine Shop VT: failed (ski-sale page 1: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "Cripple Creek Backcountry: failed (sale-skis page 1: HTTP 429).",
-              "ref": null
-            },
-            {
               "text": "CampSaver: blocked (Could not read robots.txt (HTTP 403: the retailer refused the request)).",
               "ref": null
             }
@@ -404,32 +256,32 @@
           "refs": []
         }
       ],
-      "generated_at": "2026-12-10T00:52:26+00:00",
+      "generated_at": "2026-12-10T07:37:29+00:00",
       "author": "house"
     },
     "family": {
       "kind": "ski",
-      "headline": "Buy now: 2026 Atomic Maven 103 CTI, $429 at Lone Pine Gear Exchange",
-      "dek": "We checked 1,601 discounted skis across 16 stores; 303 are in your size and budget.",
+      "headline": "Buy now: 2027 Salomon QST 106, $492 at evo",
+      "dek": "We checked 1,591 discounted skis across 16 stores; 301 are in your size and budget.",
       "sections": [
         {
           "title": "Best of today",
           "lines": [
             {
-              "text": "2026 Atomic Maven 103 CTI at Lone Pine Gear Exchange, $429 in 156 cm; about $185 under our fair-price estimate; includes adjustable demo bindings.",
-              "ref": "3a604f7e916e3d"
-            },
-            {
-              "text": "2026 Volkl M7 Mantra W at Aspen Ski and Board, $370 in 156 cm; about $235 under our fair-price estimate.",
-              "ref": "db9e2a30710403"
-            },
-            {
-              "text": "2027 Salomon QST 106 at evo, $492 in 157 cm; about $244 under our fair-price estimate.",
+              "text": "2027 Salomon QST 106 at evo, $492 in 157 cm; about $282 under our fair-price estimate.",
               "ref": "99888328d0ec65"
             },
             {
-              "text": "2026 Rossignol Sender Soul 102 at Lone Pine Gear Exchange, $380 in 156 cm; about $140 under our fair-price estimate.",
-              "ref": "5d0d8d88d1295b"
+              "text": "2026 Volkl M7 Mantra W at Aspen Ski and Board, $370 in 156 cm; about $197 under our fair-price estimate.",
+              "ref": "db9e2a30710403"
+            },
+            {
+              "text": "2026 Rossignol Rallybird Soul 102 at evo, $340 in 156 cm; about $119 under our fair-price estimate; matches your watch list.",
+              "ref": "8cb76fedd3aeae"
+            },
+            {
+              "text": "2026 Atomic Maven 103 CTI at Lone Pine Gear Exchange, $429 in 156 cm; about $185 under our fair-price estimate; includes adjustable demo bindings.",
+              "ref": "3a604f7e916e3d"
             }
           ],
           "refs": []
@@ -458,8 +310,8 @@
               "ref": "23f7c435dc553b"
             },
             {
-              "text": "New: 2023 Salomon W Stance 88 *Floor Model* at Lone Pine Gear Exchange, $155, scored 58.",
-              "ref": "32b7a6dd8d3ba3"
+              "text": "New: 2027 Blizzard Anomaly 94 at Lone Pine Gear Exchange, $850, scored 56.",
+              "ref": "6bdb2fbed0bed6"
             },
             {
               "text": "122 listings sold or came down this week.",
@@ -472,20 +324,20 @@
           "title": "Close to a buy",
           "lines": [
             {
-              "text": "2026 Dynastar M-Pro 98 at evo is $447 in 154 cm; it becomes a strong deal at about $445 (0% lower).",
-              "ref": "af63e0d31ce288"
+              "text": "2026 Rossignol Rallybird Soul 102 at Lone Pine Gear Exchange is $380 in 156 cm; it becomes a strong deal at about $375 (1% lower).",
+              "ref": "00be93c3cc3f95"
+            },
+            {
+              "text": "2026 Rossignol Rallybird Soul 102 at Lone Pine Gear Exchange is $380 in 156 cm; it becomes a strong deal at about $375 (1% lower).",
+              "ref": "23b330a57edab8"
+            },
+            {
+              "text": "2026 Head Kore 93 Ti W at evo is $315 in 156 cm; it becomes a strong deal at about $305 (3% lower).",
+              "ref": "0d36cc9806228b"
             },
             {
               "text": "2026 Dynastar M-Menace 90 at Geartrade is $164 in 160 cm; it becomes a strong deal at about $160 (2% lower).",
               "ref": "7139b5547478d5"
-            },
-            {
-              "text": "2026 Atomic Maven 103 CTI at Lone Pine Gear Exchange is $499 in 156 cm; it becomes a strong deal at about $485 (3% lower).",
-              "ref": "c022ec87ee149f"
-            },
-            {
-              "text": "2027 Salomon Départ. Ten at evo is $304 in 153 cm; it becomes a strong deal at about $295 (3% lower).",
-              "ref": "b61f4e376fbad3"
             }
           ],
           "refs": []
@@ -494,7 +346,7 @@
           "title": "Market notes",
           "lines": [
             {
-              "text": "Most strong prices: Lone Pine Gear Exchange (45), Geartrade (35), evo (16).",
+              "text": "Most strong prices: Lone Pine Gear Exchange (43), Geartrade (29), evo (22).",
               "ref": null
             },
             {
@@ -502,11 +354,11 @@
               "ref": null
             },
             {
-              "text": "In your size and budget, the most choice is from Rossignol (59), Dynastar (35), Elan (25).",
+              "text": "In your size and budget, the most choice is from Rossignol (58), Dynastar (34), Atomic (25).",
               "ref": null
             },
             {
-              "text": "149 of the 303 fitting skis are demo, resale or blemished stock.",
+              "text": "146 of the 301 fitting skis are demo, resale or blemished stock.",
               "ref": null
             }
           ],
@@ -515,6 +367,10 @@
         {
           "title": "Good deals that aren't for you",
           "lines": [
+            {
+              "text": "2026 Fischer Ranger 102 at Lone Pine Gear Exchange, $299 (score 95): no length between 152 and 162 cm (has 169, 183).",
+              "ref": "f7aae7fa8d6d2f"
+            },
             {
               "text": "2025 Atomic Maven 93 C at evo, $228 (score 91): no length between 152 and 162 cm (has 172).",
               "ref": "f26761fa9153fd"
@@ -526,10 +382,6 @@
             {
               "text": "2026 Dynastar M-Pro 108 Ti F-Team at evo, $415 (score 89): no length between 152 and 162 cm (has 182, 192).",
               "ref": "2ab67c884419b3"
-            },
-            {
-              "text": "2026 Fischer Ranger 96 at Lone Pine Gear Exchange, $299 (score 88): no length between 152 and 162 cm (has 173).",
-              "ref": "523f9f1217b9fd"
             }
           ],
           "refs": []
@@ -538,74 +390,6 @@
           "title": "Coverage",
           "lines": [
             {
-              "text": "evo: failed (sale-skis page 1: HTTP 429; used-skis page 1: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "Geartrade: partial (alpine-skis-w-bindings page 1: HTTP 429; alpine-touring-skis-unmounted page 1: HTTP 429; stio page 1: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "Utah Skis: partial (ski-outlet page 1: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "Lone Pine Gear Exchange: partial (flat-skis page 1: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "ERIK'S: partial (downhill-skis page 2: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "The Gear Room: partial (skis page 1: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "J Skis: failed (secret-stash page 1: HTTP 429; 2025-blemishes page 1: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "4FRNT: failed (stash page 1: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "DPS: failed (skis page 1: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "Moment: failed (on-sale page 1: HTTP 429; cosmeticblems page 1: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "ON3P: failed (on-sale page 1: HTTP 429; factory-sale page 1: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "Season: failed (closeouts-blems page 1: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "RMU: failed (garage-sale page 1: HTTP 429; blemished-sale-skis page 1: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "Aspen Ski and Board: failed (outlet-skis page 1: HTTP 429; sale-mens-skis page 1: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "Colorado Ski Shop: failed (sale-skis page 1: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "Alpine Shop VT: failed (ski-sale page 1: HTTP 429).",
-              "ref": null
-            },
-            {
-              "text": "Cripple Creek Backcountry: failed (sale-skis page 1: HTTP 429).",
-              "ref": null
-            },
-            {
               "text": "CampSaver: blocked (Could not read robots.txt (HTTP 403: the retailer refused the request)).",
               "ref": null
             }
@@ -613,7 +397,7 @@
           "refs": []
         }
       ],
-      "generated_at": "2026-12-10T00:52:26+00:00",
+      "generated_at": "2026-12-10T07:37:29+00:00",
       "author": "house"
     }
   }
